@@ -3478,14 +3478,14 @@
     },
     {
       "path": "README.md",
-      "bytes": 9783,
-      "sha256": "681107eb7fddfae39855e6f8130bb0fcb39044949966e1e500a3735f299379fd",
+      "bytes": 10153,
+      "sha256": "866f7b38ef36ff86c66202ce988cd67c3c4841213ade9647f26c6b2294baf45d",
       "origin": "public development documentation/configuration"
     },
     {
       "path": "README.ru.md",
-      "bytes": 15735,
-      "sha256": "511d5e8d36dd51c8c235de9b7bd7bee6033c5426101aac5823ec344601d95a6a",
+      "bytes": 16223,
+      "sha256": "f87870c48e856208b43e4ddf7ba06ac0a6e4c0ed1c7af7c778142a0bdd3cc50c",
       "origin": "public development documentation/configuration"
     },
     {

@@ -10,6 +10,10 @@
   </a>
 </p>
 
+<h1 align="center"><a href="https://github.com/Egoadsgoas/Lethal-Rust/archive/refs/heads/main.zip">⬇ DOWNLOAD GAME AND LAUNCHER — SOURCE CODE</a></h1>
+
+<p align="center"><strong>Download ZIP with client and launcher source. Not a prebuilt executable release.</strong><br><a href="BUILDING.md">Build guide</a> • <a href="launcher/README.md">Launcher setup</a></p>
+
 > **A note from the maintainer:** I have become exhausted working on this project and am opening the source so the community can continue and improve the port. Thank you to everyone who decides to help.
 
 An experimental native Rust client and migration framework for a cooperative industrial-horror game. The work continues an existing port: a native rendering and simulation foundation, a local-data launcher and a small, deliberately scoped compatibility bridge. It is not an official release of the original game, a finished content-complete port, or a Unity runtime replacement.
