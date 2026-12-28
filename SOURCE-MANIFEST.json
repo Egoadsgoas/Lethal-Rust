@@ -3478,14 +3478,14 @@
     },
     {
       "path": "README.md",
-      "bytes": 11466,
-      "sha256": "c289f57ac0964a666f6e155f2eb41bc3d5b86bdd0fff5377633a0509c63f3cca",
+      "bytes": 11694,
+      "sha256": "f2c1b4280e210163df844b913f064e71d830afd549ea90e0ef4d8ea903aee6e8",
       "origin": "public development documentation/configuration"
     },
     {
       "path": "README.ru.md",
-      "bytes": 17885,
-      "sha256": "928eab17a1784f281973670d8bedb89647661fd14beaacbacf9843f4b794baa7",
+      "bytes": 18182,
+      "sha256": "75fca839d5b543b64df735e821559cdf5dddd2bcd26ef00c48a7f4195f00fec7",
       "origin": "public development documentation/configuration"
     },
     {
@@ -4933,6 +4933,24 @@
       "bytes": 121027,
       "sha256": "ee4d0f3eb00c1824b5179324d180c8ae538f121bf71bad7cf984985c806e01d4",
       "origin": "Review-approved rendered English settings frame; not original raw asset or game binary."
+    },
+    {
+      "path": "launcher/windows-alpha/Start Lethal Rust.cmd",
+      "bytes": 485,
+      "sha256": "d1c33b622bbf05016679b96a1a832ad90a91cdde6ce0527329039d36d440d1fd",
+      "origin": "Independently authored bilingual Windows first-party launcher helper and documentation; no embedded game data."
+    },
+    {
+      "path": "launcher/windows-alpha/Start-Lethal-Rust.ps1",
+      "bytes": 10345,
+      "sha256": "3386f18a0c0a2faedf3cb71f95bc41d022d418771b0060b3b94f05195fede8e7",
+      "origin": "Independently authored bilingual Windows first-party launcher helper and documentation; no embedded game data."
+    },
+    {
+      "path": "launcher/windows-alpha/README.md",
+      "bytes": 7863,
+      "sha256": "d5deeefc37226182a0952c28ac34a9d2ae9e28a38fe1371576d854613dca720d",
+      "origin": "Independently authored bilingual Windows first-party launcher helper and documentation; no embedded game data."
     }
   ],
   "publicSanitizations": [

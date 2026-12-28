@@ -10,9 +10,9 @@
   </a>
 </p>
 
-<h1 align="center"><a href="https://github.com/Egoadsgoas/Lethal-Rust/archive/refs/heads/main.zip">⬇ DOWNLOAD GAME AND LAUNCHER — SOURCE CODE</a></h1>
+<h1 align="center"><a href="https://github.com/Egoadsgoas/Lethal-Rust/releases/tag/v0.1.0-alpha.1">⬇ DOWNLOAD GAME CLIENT AND LAUNCHER — WINDOWS ALPHA</a></h1>
 
-<p align="center"><strong>Download ZIP with client and launcher source. Not a prebuilt executable release.</strong><br><a href="BUILDING.md">Build guide</a> • <a href="launcher/README.md">Launcher setup</a></p>
+<p align="center"><strong>Windows x64 development preview. Compatible installed game AND a separately authorized prepared resource export are required; original game files are not included.</strong><br><a href="https://github.com/Egoadsgoas/Lethal-Rust/archive/refs/heads/main.zip">Source ZIP</a> • <a href="BUILDING.md">Build guide</a> • <a href="launcher/windows-alpha/README.md">Bilingual launcher / folder selection</a></p>
 
 > **A note from the maintainer:** I have become exhausted working on this project and am opening the source so the community can continue and improve the port. Thank you to everyone who decides to help.
 

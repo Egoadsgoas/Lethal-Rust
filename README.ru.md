@@ -10,9 +10,9 @@
   </a>
 </p>
 
-<h1 align="center"><a href="https://github.com/Egoadsgoas/Lethal-Rust/archive/refs/heads/main.zip">⬇ СКАЧАТЬ ИГРУ И ЛАУНЧЕР — ИСХОДНИКИ</a></h1>
+<h1 align="center"><a href="https://github.com/Egoadsgoas/Lethal-Rust/releases/tag/v0.1.0-alpha.1">⬇ СКАЧАТЬ ИГРУ И ЛАУНЧЕР — WINDOWS АЛЬФА</a></h1>
 
-<p align="center"><strong>ZIP с исходниками клиента и лаунчера. Готовый публичный EXE пока не выпущен.</strong><br><a href="BUILDING.md">Инструкция сборки</a> • <a href="launcher/README.md">Настройка лаунчера</a></p>
+<p align="center"><strong>Альфа для Windows x64. Нужна совместимая установленная игра И отдельно подготовленный разрешённый экспорт ресурсов; оригинальные файлы игры не включены.</strong><br><a href="https://github.com/Egoadsgoas/Lethal-Rust/archive/refs/heads/main.zip">ZIP исходников</a> • <a href="BUILDING.md">Инструкция сборки</a> • <a href="launcher/windows-alpha/README.md">Двуязычный запускатор / выбор папки</a></p>
 
 > **От сопровождающего проекта:** я устал от работы над этим проектом и открываю исходный код, чтобы сообщество могло продолжить разработку и улучшить порт. Спасибо всем, кто решит помочь.
 
