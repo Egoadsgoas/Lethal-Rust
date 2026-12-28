@@ -1,0 +1,92 @@
+[package]
+name = "lre_original_mesh"
+version = "0.1.0"
+edition = "2024"
+publish = false
+[workspace]
+[dependencies]
+wgpu = { version = "=26.0.1", default-features = false, features = ["std","parking_lot","wgsl","vulkan","dx12"] }
+glam = "0.30"
+png = "0.18"
+pollster = "0.4"
+bytemuck = {version = "1.23", features=["derive"]}
+serde_json = "1"
+[profile.release]
+opt-level = 2
+strip = "debuginfo"
+
+[features]
+terminal-host=["live-client","lre-original-mod-bridge/terminal-host","factory-postgen"]
+crawler-source-qa=["dep:lre-original-player-animator","dep:lre-original-spawn"]
+factory-postgen=["live-client","dep:lre-original-dungeon","lre-original-ship-walk/factory-postgen"]
+factory-source-qa=["factory-postgen"]
+live-client=["dep:lre-original-mod-bridge","dep:lre-original-remote-body","dep:lre-original-replication","dep:lre-original-audio","dep:cpal","dep:serde","dep:winit","dep:fontdue","dep:lre-original-ship-walk","dep:lre-original-physics","dep:lre-original-movement","dep:lre-original-menu","dep:lre-original-arms-ik","dep:lre-original-player-animator"]
+[dependencies.lre-original-spawn]
+path="../spawn"
+optional=true
+
+[dependencies.lre-original-dungeon]
+path="../dungeon-port"
+features=["first-placement"]
+optional=true
+
+[dependencies.winit]
+version="=0.30.13"
+optional=true
+[dependencies.fontdue]
+version="=0.9.5"
+optional=true
+[dependencies.lre-original-physics]
+path="../physics"
+optional=true
+[dependencies.lre-original-ship-walk]
+path="../ship-walk"
+optional=true
+features=["live-return"]
+[[bin]]
+name="lre_ship_client"
+path="src/bin/lre_ship_client.rs"
+required-features=["live-client"]
+
+
+[dependencies.lre-original-movement]
+path="../movement"
+optional=true
+
+[dependencies.lre-original-menu]
+path="../menu"
+optional=true
+
+[dependencies.lre-original-arms-ik]
+path="../arms-ik"
+optional=true
+
+[dependencies.lre-original-player-animator]
+path="../player-animator"
+optional=true
+
+[dependencies.lre-original-audio]
+path="../audio-port"
+optional=true
+
+[dependencies.cpal]
+version="=0.16.0"
+optional=true
+
+[dependencies.lre-original-remote-body]
+path="../replication/remote-body-probe"
+optional=true
+
+[dependencies.lre-original-replication]
+path="../replication"
+optional=true
+
+[dependencies.serde]
+version="1"
+features=["derive"]
+optional=true
+
+[dependencies.lre-original-mod-bridge]
+path="../mod-bridge"
+optional=true
+features=["live-observation"]

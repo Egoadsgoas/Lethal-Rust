@@ -1,0 +1,4928 @@
+{
+  "schema": 1,
+  "scope": "Publication staging development preview: reviewed clean source code plus exactly six explicitly reviewed rendered gameplay demonstration media. Native Windows x64 release compilation and scoped local startup passed; no game executable/raw resource distribution or full game parity claim. Lists every included file except this manifest; no Git history transferred.",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 102,
+      "sha256": "6c3ac855c9730b0ccee0bf67c22e68374c0d1d5c9083bd853cb82cc429673cef",
+      "origin": "public development documentation/configuration"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 1088,
+      "sha256": "27f6d228382f15f99282d38c186911465a83f13711b266c9dc814caae4b166c6",
+      "origin": "public development documentation/configuration"
+    },
+    {
+      "path": "arms-ik/Cargo.lock",
+      "bytes": 2678,
+      "sha256": "9e3fe353f292e55bdfb2c5236d51bb4d2bcdbeaad37063a1fe6f743ed2cc9481",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "arms-ik/Cargo.toml",
+      "bytes": 173,
+      "sha256": "5c9a7dfc6b8813056ffdea967dc4ae47d7654e9a11cb8cfd586c5de1cf86da4d",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "arms-ik/examples/report_fixture.rs",
+      "bytes": 836,
+      "sha256": "e328f6dbff99ea05c64a2c91cd284ea6df25a11a3c43a4dcd112e94cb6a039e1",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "arms-ik/src/fixtures.rs",
+      "bytes": 8315,
+      "sha256": "15976bcf581d07eff22b72007981ed74ce3710bd5aad0109cc4382de3bcad933",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "arms-ik/src/lib.rs",
+      "bytes": 9483,
+      "sha256": "77fc26191987394b45efe22b0e445e0fb57a86362160be19a5f47a3e2be4641a",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "arms-ik/src/main.rs",
+      "bytes": 1762,
+      "sha256": "aceab80a9218d133ef655b0429384ed70ba1b8a85949b695c4f56c02e06928c6",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "arms-ik/src/math.rs",
+      "bytes": 3931,
+      "sha256": "9f33e9618124d56537f13e1984f085fafc92bd608bb760740167351a12ac9f19",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "arms-ik/tests/original_arms.rs",
+      "bytes": 4571,
+      "sha256": "c33f7ebbae714e475c824a9fb727bd3f5089cc5a9d0a2cb607478211f56d7389",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "audio-port/Cargo.lock",
+      "bytes": 2676,
+      "sha256": "6300c1dc3a5dd7a916e1ddd7974bb9e3b430877218f5aed048d89640644aea49",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "audio-port/Cargo.toml",
+      "bytes": 171,
+      "sha256": "e4873473e5f2443bded12425674d48344d27f2e60f7ab53b647a257ef2893d8b",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "audio-port/examples/replay_cues.rs",
+      "bytes": 1752,
+      "sha256": "fcd03c468dbc63df64e0c21b82427b24953a248ef6c445260d5041e089461a15",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "audio-port/src/cues.rs",
+      "bytes": 13646,
+      "sha256": "cd214b5e695830d58c3732c16bc41d1b730e1653cb01a59e1c52a4a4ff102115",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "audio-port/src/event_stream.rs",
+      "bytes": 8320,
+      "sha256": "7e2f1df390165b7a53f55a4df4d9b06bea7b22e87b7981891e219b2e881a8eb4",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "audio-port/src/lib.rs",
+      "bytes": 11929,
+      "sha256": "afcf81ae85cb040dc0801443c94b3394fd592697f1d03bad71a2447d58272631",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "audio-port/src/local_voice_codec.rs",
+      "bytes": 4777,
+      "sha256": "ad7922829fe8c3e40d99ed4e4f8e4a09e90bf34b8fcfe8dd53a1a7e58d24175b",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "audio-port/src/main.rs",
+      "bytes": 1817,
+      "sha256": "8075d39f121f721072f476537f2ac105ac13701fc81f586c8c87b60cfabcb78a",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "audio-port/src/mixer.rs",
+      "bytes": 40345,
+      "sha256": "14dfe1d31e1c569c2b346ab7a44354b8768c992b71f8d4dfc93a6e6eb9bc01a2",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "audio-port/src/pcm.rs",
+      "bytes": 8430,
+      "sha256": "b04ff7a50a31c553b1ce9337d6a51937d9d117d33608988e7f69f6825c91654e",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "audio-port/src/source_events.rs",
+      "bytes": 7272,
+      "sha256": "bfcaf50624fe98d03acbe5deb6a28dced0884d2f851e14f990e1f9c81a2bc031",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "audio-port/src/voice_mix.rs",
+      "bytes": 5843,
+      "sha256": "32997be62ecfcbb703085c2e9563176aea3c5d012cb996e424ffa431032e5d22",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "audio-port/src/voice.rs",
+      "bytes": 7356,
+      "sha256": "0999d9d1963badade621a6a026dcf7b5689ef2c9303a57c7c427e20fe469343f",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "audio-port/tests/audio.rs",
+      "bytes": 2120,
+      "sha256": "11ee542da141cee4f7bf64ca3b2e718b186c77f413aef5ffe44eefe2f11bc406",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "audio-port/tests/cues.rs",
+      "bytes": 6362,
+      "sha256": "ef37f58f0029e7312c38b7ebc6b05aa8223f2f5dedf2af5953f9b2747d73a68e",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "audio-port/tests/media_format_and_replay.rs",
+      "bytes": 6204,
+      "sha256": "7df0a2a91bdfc991f8a74dc3fd28d0e1c61e413cb96733726d1d16dd43d0cf7f",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "audio-port/tests/mixer_clock.rs",
+      "bytes": 3174,
+      "sha256": "48ae0baaef6799bb82dc6930e559213f392a870ee0c0521a9e2b0dd3b10924b8",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "audio-port/tests/mixer_loops.rs",
+      "bytes": 4518,
+      "sha256": "42c4973bb5a0221b143548988e9dcd3918856285fd0c403a00378630c5762d07",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "audio-port/tests/mixer_source.rs",
+      "bytes": 9242,
+      "sha256": "34aa6bba1a7974e8e090fb2ceb95df1b954e2caabaa037321ad035d1dc9461e3",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "audio-port/tests/motor_retune.rs",
+      "bytes": 1205,
+      "sha256": "eacbd941ea9db143fd7a8341610cf1a589b195ee4e10518f064dfd7d99a6045f",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "audio-port/tests/moving_source.rs",
+      "bytes": 1411,
+      "sha256": "620e47bf758c914e554c50d7a56659a5049da13479d1f828f58b18b07381156a",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "audio-port/tests/voice_native.rs",
+      "bytes": 3360,
+      "sha256": "d66a1a92e6a66cbbc3c26e3f8f4242d3f349e92b7c2e7d9f70b9ee17c6d13c12",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "BUILDING.md",
+      "bytes": 11189,
+      "sha256": "ea25532e4248c49f7ef927583bbed00b58785569c83204fbaac91fb37d428c90",
+      "origin": "public development documentation/configuration"
+    },
+    {
+      "path": "company-sale/Cargo.lock",
+      "bytes": 2891,
+      "sha256": "7b0ff9fc05e5086d47b902dcd93b90a3ead9d8d59ded7fe4075ba62a248db18f",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "company-sale/Cargo.toml",
+      "bytes": 203,
+      "sha256": "15fcd08da0e26dbe099aa63b2163973130e16022e641d0f2e48742ed4ad09c7e",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "company-sale/src/lib.rs",
+      "bytes": 18944,
+      "sha256": "3a106640d232635c4a20982640a02b9110aabe208c3aed71ac03aba005671a35",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "company-sale/src/placement_random.rs",
+      "bytes": 2174,
+      "sha256": "35910350a287b9d3098e5a61368b17452f2967cf303a49c8a6407360060a0709",
+      "origin": "public-stage authored code/dependency metadata"
+    },
+    {
+      "path": "company-sale/tests/local_causality.rs",
+      "bytes": 14222,
+      "sha256": "2930d37cfb86fb1118e718f1b1b1efd5bf1555fd4147fdbe2ef482aecfe33628",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "bytes": 3017,
+      "sha256": "478086b25a9e82670bfba4ba1af11aa58abf75a216a3ad9dfa4a1c031839b3e0",
+      "origin": "public development documentation/configuration"
+    },
+    {
+      "path": "DEPENDENCIES.md",
+      "bytes": 14324,
+      "sha256": "3f1fdd7ea25b75d797c243a14307b0ca4d8a8ac9993dae9828b18b4ac998f1cb",
+      "origin": "new public review documentation"
+    },
+    {
+      "path": "docs/ASSET_PIPELINE.md",
+      "bytes": 5595,
+      "sha256": "4a4a19a4f6a0e9f44c5e4bb8f739555523f08690a7a23603556a3c4a18ceb8b1",
+      "origin": "public development documentation/configuration"
+    },
+    {
+      "path": "docs/examples/minimal-export/assets/example.json",
+      "bytes": 2,
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "origin": "independently authored neutral documentation fixture"
+    },
+    {
+      "path": "docs/examples/minimal-export/lre-local-export.json",
+      "bytes": 253,
+      "sha256": "1844a8050491046bcf6af5c4a12ce863dffce02d208a0ae79e3cc8b46685ae51",
+      "origin": "independently authored neutral documentation fixture"
+    },
+    {
+      "path": "docs/examples/minimal-export/README.md",
+      "bytes": 588,
+      "sha256": "7f0dd9eebd165021c662940c6390134a736d7622cc533e68e5d680f59f76c0d1",
+      "origin": "independently authored neutral documentation fixture"
+    },
+    {
+      "path": "docs/media/company-sale-hook.jpg",
+      "bytes": 84090,
+      "sha256": "a4a4a72dcab30988846c8027b37e2962d8f995c898427aed277eb3fd2de662b9",
+      "origin": "review-approved rendered gameplay frame; not original raw asset or MIT media grant"
+    },
+    {
+      "path": "docs/media/delivered-flashlight.jpg",
+      "bytes": 102218,
+      "sha256": "d9c564d819e95e33ecdf8ceaf1a0a34014d6dfb6d85100ad351f61958c0ac96a",
+      "origin": "review-approved rendered gameplay frame; not original raw asset or MIT media grant"
+    },
+    {
+      "path": "docs/media/Lethal-Rust-Public-Showcase.mp4",
+      "bytes": 52422711,
+      "sha256": "bd07ac7c4fb2eff54338c5e1878083c5053823233b0795cf90550d2462b8f220",
+      "origin": "review-approved rendered gameplay video, original score/procedural UI audio; not original raw asset or MIT media grant"
+    },
+    {
+      "path": "docs/media/physical-terminal.jpg",
+      "bytes": 74504,
+      "sha256": "cbac9eee82fec893b78fea6e2382e445968b67011d0fe68bd582d3984b57a42f",
+      "origin": "review-approved rendered gameplay frame; not original raw asset or MIT media grant"
+    },
+    {
+      "path": "docs/media/settings-ru.jpg",
+      "bytes": 106977,
+      "sha256": "96c986935fff93744191026054cfc23ab2e136abe72d934b238b292d64b45b24",
+      "origin": "review-approved rendered gameplay frame; not original raw asset or MIT media grant"
+    },
+    {
+      "path": "docs/media/ship-interior.jpg",
+      "bytes": 71208,
+      "sha256": "248246561b88dc7481693d7066934c9569d424b04f3dbe1b0323ed0cf430fc4d",
+      "origin": "review-approved rendered gameplay frame; not original raw asset or MIT media grant"
+    },
+    {
+      "path": "docs/media/SHOWCASE.md",
+      "bytes": 3365,
+      "sha256": "735ba5a1a072ea948b7a3ce31140864cb2d406a876c58382c4482585fb8e0fd9",
+      "origin": "public development documentation/configuration"
+    },
+    {
+      "path": "docs/THIRD_PARTY_WINDOWS.md",
+      "bytes": 24364,
+      "sha256": "6bbb2103f4b9f0da80341973a927cdee723a456195addf4464afdae6b137d5ff",
+      "origin": "public development documentation/configuration"
+    },
+    {
+      "path": "dungeon-port/Cargo.lock",
+      "bytes": 15523,
+      "sha256": "615c3b10f02697e7a3952e7e5ff6e4a2b24259bf1f628c3efb183d9caac2caaf",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/Cargo.toml",
+      "bytes": 1952,
+      "sha256": "d676e44ee27dfa7d0ee5ca37f7a425ea87cfadc6e0692eea65d865c49e71a7dd",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/examples/first_placement.rs",
+      "bytes": 1870,
+      "sha256": "95f6d176f5bdf78983ceb236c3e4da874ddd0c255b55c68fd4608929ee672e3d",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/examples/ingress_packet.rs",
+      "bytes": 1566,
+      "sha256": "d13742e3b3465ce9cd071d7ad377da0f5644e838e6b4a83800699b22f151cb51",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/examples/nav_recast_inputs.rs",
+      "bytes": 5370,
+      "sha256": "5627df03e9bd347a6aaaceb851bf65c5c354aebc081e32079a57284fe5947ecd",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/examples/outdoor_approach.rs",
+      "bytes": 29072,
+      "sha256": "a2dbb7a9921b9881f7232191ed0db57e678854ae4a441d88369ee5055dbdf1cd",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/examples/proxy_branch.rs",
+      "bytes": 1310,
+      "sha256": "5bfa4b1dddb556dd6e5e9284828ba0187ada6ec3484af512e3d2d1b86747c1b2",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/examples/proxy_main_path.rs",
+      "bytes": 3056,
+      "sha256": "6252d97614910c19d99bd292429c2f459872294c3d448d50fd1eddb4cc5387b2",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/examples/proxy_prefix.rs",
+      "bytes": 1456,
+      "sha256": "f38a5b054357e5fbc645cf49878e5916b8ba7d0f95b531b18571e6b651f4a962",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/examples/seed.rs",
+      "bytes": 724,
+      "sha256": "67bba640c59ab40a7f0670cd962288a2f63fb6601ecade83db227e17a2666da0",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/src/branch_check.rs",
+      "bytes": 3851,
+      "sha256": "2bf764acad4bc1f48cd7092a721dc9e4b937c9efb72de9961f8f81e80e105368",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/src/branch_pass.rs",
+      "bytes": 5436,
+      "sha256": "cc667d89377227bb22735bc04e0b7dba45605b872383d00e94ae16b05e1bb44a",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/src/branches.rs",
+      "bytes": 9408,
+      "sha256": "d496392dc0efa50ce7685799a575ec0f257f1f172da3e528df6a765e96720062",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/src/continuation.rs",
+      "bytes": 23351,
+      "sha256": "76dc42d8c266317e9680b0eb0c2a9f4c55617161e858cabd83019e1fb461d2ff",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/src/entrance_runtime.rs",
+      "bytes": 17139,
+      "sha256": "9cf311ae19add5fd14c39bd9b0ecc82704c64f5cfd68cb0f2be9b9e95d25e5e3",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/src/entrance.rs",
+      "bytes": 17438,
+      "sha256": "afac2763881e070b1b2ae4a3d41a7b1cd884d9e0f1391be92fbe8cd575e1a415",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/src/entry.rs",
+      "bytes": 14476,
+      "sha256": "de7cef33b6f5e1f34f436abd1f4ce9b79b3027659a5230b448dbac9be3c8e4da",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/src/finalize_proxy.rs",
+      "bytes": 10976,
+      "sha256": "ec3d8e1aa17a973f39c4d49af7a346e551df536fb979db053f08f3e83ac4d500",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/src/full_floor.rs",
+      "bytes": 3476,
+      "sha256": "becefa6f631fee65eac1db47ce3171dc53e2d600c49b6ce868028f4e9aa173b3",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/src/ingress_packet.rs",
+      "bytes": 17420,
+      "sha256": "c33555e86fe0572b5e8cb7e9872916b3ba1c7ad425853b7698cd905f46c354cc",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/src/lib.rs",
+      "bytes": 11817,
+      "sha256": "9dd75a2542b9f1d71eb4914e67406829d96807c914c240f7318677e61bfad0a4",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/src/nav_build_inputs.rs",
+      "bytes": 6768,
+      "sha256": "8b8a5e7b0bd2929a37224e85855875a6fd9099f3b9bf6f9df4b87f6c68e224a7",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/src/nav_operation.rs",
+      "bytes": 4887,
+      "sha256": "195dbb802d05d70d2fa1e607a6fa5051e16f2630e4fa18fae30dabe5af9c1ff3",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/src/placement.rs",
+      "bytes": 24447,
+      "sha256": "7a2c8bd416d9320cdb4d8b8f6707685f9a4f458e2d81350c66c76a995d5b740b",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/src/player_clearance.rs",
+      "bytes": 5397,
+      "sha256": "db47f6e5bf8233285324f1ca0d91541e9e48136223daa73ba547818aca046224",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/src/postgen_physics.rs",
+      "bytes": 6842,
+      "sha256": "3c037a353d1ada88a5bba5b82a88eb0a9cfa84a2dad665f637f1140ae0d9dfbd",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/src/prop_visibility.rs",
+      "bytes": 4296,
+      "sha256": "1cac856320542aab2c7e1aab0093a52dbe2f6e5aceb71dcf6c1c1bd69382e090",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/src/recast_approx_candidates.rs",
+      "bytes": 841,
+      "sha256": "cc95360c22edf4ffe16aa2b4a688db86fb5f84fe74e09815b39f4348dd7e23a1",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/src/recast_reference.rs",
+      "bytes": 3681,
+      "sha256": "cbeb31b142b2f2c6f4e8e7b6f9ef1f2c41c88eca41a3a560d921a96d0c4d8b1a",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/src/rewind.rs",
+      "bytes": 12411,
+      "sha256": "a85d50f3fdfb142563c0c6d3252fad0c896b4d93fe4c43f92c60576dd05c25ee",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/src/room_fixture.rs",
+      "bytes": 18640,
+      "sha256": "e7d530c3d482b136a8bfda0489178bf3bec140c923c4aa51c4ac145fd0cac2b1",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/src/second.rs",
+      "bytes": 17332,
+      "sha256": "c751a913cacec44ba0fc9508cbbea9a3b9ee37645f6c613318b39611b3abf92b",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/src/start_room.rs",
+      "bytes": 17842,
+      "sha256": "331158d57bf050fc2150f5b0eb7b0be8addf705e80889c296d13bd119b6fc344",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/src/startroom_power.rs",
+      "bytes": 5728,
+      "sha256": "e3761ef7043b651e6f8fb558f125be072fdf4f5ad4a7e877237713c01cfc0533",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/tests/branch_pass.rs",
+      "bytes": 2939,
+      "sha256": "20fbece93248dd248e5609dfdb3a1a3ea37c9e826a1b08e802c65bced379302f",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/tests/branches.rs",
+      "bytes": 7585,
+      "sha256": "2e83030f8927a24b4dc6c7da883067ca1e2aa7b303a97f2c8bab92cbb5169bcf",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/tests/entrance_runtime.rs",
+      "bytes": 12108,
+      "sha256": "a8fb0d3aafb77f86f4e204f3a48c651e478a454132986b06bb96b69758348e82",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/tests/entrance.rs",
+      "bytes": 6065,
+      "sha256": "519acb7274827b0c35abe46eb01b8ab019000742669223c79fbecf06d9aba20f",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/tests/entry.rs",
+      "bytes": 1901,
+      "sha256": "39ecf95973d08d188ff22393b202bf879b6c7e869c6b05a081958b8aba2a2d54",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/tests/final_physical.rs",
+      "bytes": 7973,
+      "sha256": "5327b5f62490ddc3a3314cb8b833a9db8b6319197113d740f9e2639f5accd240",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/tests/final_proxy.rs",
+      "bytes": 4097,
+      "sha256": "9f10afd6bf9c45e9c0ba8331b74279ccd6b1c241e8cfad9de54de55b6186674b",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/tests/first_tile.rs",
+      "bytes": 3502,
+      "sha256": "68a12aaf0f5d84b1df2cddb95afc2f6985ed516e1c098fb3f010a487f41b6ca1",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/tests/full_floor.rs",
+      "bytes": 5031,
+      "sha256": "8d2a9807e9e0b1451a596b8fbd2bbfbb7bf8e888d534547de42515ef8889e1be",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/tests/ingress_packet.rs",
+      "bytes": 5451,
+      "sha256": "e29945ae15cf230982ff22696244b666e90701edeabf6c380824c892b1919942",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/tests/nav_active_vents.rs",
+      "bytes": 2200,
+      "sha256": "fcffba4705678fd58c71c5b4b4b988847a45c69880b44ecd96235c4c557abdc1",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/tests/nav_build_inputs.rs",
+      "bytes": 2841,
+      "sha256": "2d94a137e564349ef034a91553c26d644b8f902a69b261206e93e7868c2c1b0d",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/tests/nav_full_reference.rs",
+      "bytes": 2603,
+      "sha256": "bedd78f42ea808d92a49c4909e36ae54d7a90e6e30267894764232c4e56ac3a2",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/tests/nav_operations.rs",
+      "bytes": 3407,
+      "sha256": "2c8e6178c3eb57e115acc219d872c10e2bfc345005c57cb55dc56bc863ed9875",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/tests/original.rs",
+      "bytes": 4592,
+      "sha256": "7de93fb93edf639061facf3019583bf59a457270d0e5cbe053ffb7745c9f8d8a",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/tests/postgen_physics.rs",
+      "bytes": 2613,
+      "sha256": "f36c99bd64d13458a4836f37a4920d4ea5ab33492f59cb770149e41956ea9dd6",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/tests/proxy_prefix.rs",
+      "bytes": 6845,
+      "sha256": "3a0461c3e0b15d9bbc99dd779a83e71864f46e964cc14d3bb39ea5a5f6a41bfe",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/tests/recast_reference.rs",
+      "bytes": 2173,
+      "sha256": "52b9d47e76619af355fa323de6220fa3453320b39e3ba4b6ff1f70ca2e52ff34",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/tests/rewind.rs",
+      "bytes": 9547,
+      "sha256": "2d629f8155ef5993e048ca0c0edf3d5d9acdd1cc64ec561f0d4d80beabc333ce",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/tests/room_lighting.rs",
+      "bytes": 4440,
+      "sha256": "02783025b74c53fac30e0d150641bb68d5316ca6d62ace477b1ca69c8d924cca",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/tests/second_physical.rs",
+      "bytes": 4668,
+      "sha256": "812bb182e8bfb87d66d84de191b9f7ce85f9dfc5131fe285dccc348f3ffd3647",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/tests/second.rs",
+      "bytes": 4351,
+      "sha256": "8b10932d049668dd4d8aca7438f6e43ece85590103afad0e7c9442272a1d77d1",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/tests/seed139_camera.rs",
+      "bytes": 8768,
+      "sha256": "6ea1f3751ff4ed29cbed7b83410c6c9edbc338ec3e9150b0ced8450f87b6eba3",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "dungeon-port/tests/third_physical.rs",
+      "bytes": 4310,
+      "sha256": "0de06197dac9508121315dbeb55a45b071d13f8bc1ce004cde26c954e896897c",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "factory-scrap-handoff/Cargo.lock",
+      "bytes": 15601,
+      "sha256": "b952257bc593519ac2f18288f9d3787471f0df426003b4d89a64d9da9458d3a9",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "factory-scrap-handoff/Cargo.toml",
+      "bytes": 378,
+      "sha256": "35323898674f1cae1ed95853b415b78991063dfa9eb9cbbb66d1ea4e834fce70",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "factory-scrap-handoff/src/active_floor.rs",
+      "bytes": 1652,
+      "sha256": "ecbc84fb53d663a59cc0c086be6dd9db6ed627b4b8451f48a47a393354c9dd0f",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "factory-scrap-handoff/src/captured_markers.rs",
+      "bytes": 2480,
+      "sha256": "aa98392af18260e043576307f968f69a454c74cc00316a3b7594ece0e143e570",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "factory-scrap-handoff/src/lib.rs",
+      "bytes": 8150,
+      "sha256": "1b6492750ae4659606380a47fa6fdb2b0a11e42441e144ae013879f5a24fa29e",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "factory-scrap-handoff/src/native_nav.rs",
+      "bytes": 14807,
+      "sha256": "6a1e752dbaa579c3ff97dd0fcebab96ee0d22e3025e6329fdda080ed552f1f3b",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "factory-scrap-handoff/src/native_round.rs",
+      "bytes": 3136,
+      "sha256": "74b3e73d5778012cb59762d31c9806f6dbac00cda65b8434fb52ae9ec721afa8",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "factory-scrap-handoff/src/proxy_census.rs",
+      "bytes": 1349,
+      "sha256": "99339338dede218c7ad47c2ac5fba8d7a212f2e1fa67779abfd28ca23c97151a",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "factory-scrap-handoff/tests/active_floor.rs",
+      "bytes": 2766,
+      "sha256": "bb0c1abdfbb863ecf7a7af3e45fc6a4f47cf4cb97af8806bc6565532769e5dc5",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "factory-scrap-handoff/tests/branch_clone_markers.rs",
+      "bytes": 2493,
+      "sha256": "8b88b5b938b2a274ba11ccc4771608c26b2a687c7e6a70a8303b6a9db62d98c5",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "factory-scrap-handoff/tests/final_census.rs",
+      "bytes": 2005,
+      "sha256": "f225fe9975d690e0f44358b433f2d93da8680d54e1428e24c92dcd3a50b54997",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "factory-scrap-handoff/tests/final_floor_markers.rs",
+      "bytes": 3938,
+      "sha256": "d1e2926488e219aeb982761c746f1aed0b18e379dcf6a4fccc8a513941072e30",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "factory-scrap-handoff/tests/materialized.rs",
+      "bytes": 7865,
+      "sha256": "fb471e86519986425f1257a8df624d4b4b61487c51031fd37aad613a63affb89",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "factory-scrap-handoff/tests/native_nav.rs",
+      "bytes": 4691,
+      "sha256": "34b48bdd326a0648f4f465b9fc219c07e339ca3b995fef55e32a24c928693409",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "factory-scrap-handoff/tests/proxy_census.rs",
+      "bytes": 2429,
+      "sha256": "fb78c8d430fb6e485186c8a7fc0ebeeb3f9134cd42bf9a420b84902d1d582696",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "gordion-return/Cargo.lock",
+      "bytes": 17144,
+      "sha256": "7f36dd9f9d2ae2d760feaddf24659f60adf4f904ea0260df7840c8c4523cc233",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "gordion-return/Cargo.toml",
+      "bytes": 744,
+      "sha256": "97f7218d2806b8e3981832163f6ea87b7f397f5a60a2dd90040877b913e15982",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "gordion-return/src/checkpoint.rs",
+      "bytes": 2677,
+      "sha256": "53c1c3f7dc80489083ce6f9994ee3ce530f303701d2f7361515c4e247389f807",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "gordion-return/src/desk_link.rs",
+      "bytes": 10987,
+      "sha256": "6e866d285e507a586715a6cc861e3a279bc9afdcef224dabf136c7049082942f",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "gordion-return/src/desk_patience.rs",
+      "bytes": 5822,
+      "sha256": "31d11e4b3cfca88a041ccdaf49248133df94f40c6447e664f9d129c32555f8e3",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "gordion-return/src/desk_producer.rs",
+      "bytes": 35262,
+      "sha256": "03a041f413a5c05254ba8862b56c8911b2789910348393d0be9fa3c14a15af51",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "gordion-return/src/lib.rs",
+      "bytes": 20203,
+      "sha256": "24a1781cc28adaff9701be312fb1e688fc1c4e63fe4cf402e254b50338f7182f",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "gordion-return/src/native_paid_slot.rs",
+      "bytes": 4265,
+      "sha256": "190a733c3f632bae6297f57645e2d9e0b39c12ca87fa1024d9a05581fc2da9ac",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "gordion-return/tests/lifecycle.rs",
+      "bytes": 20701,
+      "sha256": "a82896b529a52d2e15cd71b32eaef47fd3424294ea44f398f993b771c63f8a49",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "gordion-return/tests/reopen.rs",
+      "bytes": 2020,
+      "sha256": "ee4f264cf0bf80554e488793771a4ffdcd8d4bf997f974b489910850d9a4d67e",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "gordion-return/tests/witness_desk.rs",
+      "bytes": 51073,
+      "sha256": "1240ef181f84ba9dc6e9db2c352811864b8b2bc965501a46daa0d590f06a525a",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "integration/Cargo.lock",
+      "bytes": 2934,
+      "sha256": "5f940a5d20d83390f1b9edea5f91196c9f7430272cc8f484e1a9b0fe6259c6a4",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "integration/Cargo.toml",
+      "bytes": 236,
+      "sha256": "17ec05ea40c9315037c269ddad1fcdbae1f97f485297e003af42813450444297",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "integration/src/item_definition.rs",
+      "bytes": 5580,
+      "sha256": "ec56d1855af83fe0a97226dd48378b3c1d073069729c3ca8b5bb5c3a22d737d5",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "integration/src/item_order.rs",
+      "bytes": 5542,
+      "sha256": "fa6bf461406256b1d86ecdff9d0975385e83295a2f48ca2ada7e3a421ebafd6d",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "integration/src/lib.rs",
+      "bytes": 21434,
+      "sha256": "7bd1a1c60aaf7ab3ec2c7b6cc476428ee62cbf3532e3713c36fe5d68945af041",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "integration/src/main.rs",
+      "bytes": 6554,
+      "sha256": "31170a2322136c1b337f07f2f0b8a93357d751a2783f650c269056e3b52f77e4",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "integration/src/market.rs",
+      "bytes": 10672,
+      "sha256": "90007bc7b5ecb3733b513b1b56572028cdd868aedde15e2232c7f5f5ee948a48",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "integration/src/matrix.rs",
+      "bytes": 6794,
+      "sha256": "46a350b2510f2a6c98edeb023e880ae5d757ab5067ef4a4c6d56088ed7b6c732",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "integration/src/smart.rs",
+      "bytes": 6368,
+      "sha256": "229f6238fd84fa03080374cdf24dcfede3a1c872bf174566f61a8feba89c5c5c",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "interactions/Cargo.lock",
+      "bytes": 2683,
+      "sha256": "e20e5b1b258acd195391865fee25420d2cefd118efd38721f4c8c46a95f578fd",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "interactions/Cargo.toml",
+      "bytes": 199,
+      "sha256": "89c6596ba7c3249bc49ca0509a20f1b6a16d6408e44bb1cc27a8dcde1d85cf56",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "interactions/src/assets.rs",
+      "bytes": 5841,
+      "sha256": "80a95be5da96418c8563a504a8c796c5150b4c10111a28a0af2441096444e9dd",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "interactions/src/door.rs",
+      "bytes": 4967,
+      "sha256": "6c387811931520ebc2010c09bab3af9b31f766a08f8d3c90e17981878f4d5073",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "interactions/src/lib.rs",
+      "bytes": 224,
+      "sha256": "2dbdc658259b67867f10fd088a76288d67ccede42e8fc3fc7cd29629487b7705",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "interactions/src/main.rs",
+      "bytes": 3915,
+      "sha256": "23c6cf9e32ddc1f79a9de0f4b95bd08b137c7b58ea8904fa205b91fba4d47974",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "interactions/src/trigger.rs",
+      "bytes": 3478,
+      "sha256": "3b94ff1798187dcfe8943850b2906efacbb1fdbf18ce5e41d88b02957b84107e",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "interactions/tests/compare.rs",
+      "bytes": 8335,
+      "sha256": "86ca7d6f7d02807ac8a3f148e48bc5d7826dd6f43a2deac31f9dcb64f27439a9",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "ladder-port/Cargo.lock",
+      "bytes": 15382,
+      "sha256": "0e9ab61b4f7948764745fe2c565fad0094111df487a788893268e94d0a60a0e5",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "ladder-port/Cargo.toml",
+      "bytes": 526,
+      "sha256": "cc06ca28988bdde2629e7e41a3537ae0b3a9eee4dd0a14627599e22348cdbb9d",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "ladder-port/src/catalogue.rs",
+      "bytes": 11475,
+      "sha256": "80fa46c58c11442ff15f8abe6400931d6b4bd53eb78dc9399ea3d9aa4f7f1f74",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "ladder-port/src/lib.rs",
+      "bytes": 17339,
+      "sha256": "b16f7c763788eff012e789033fd463aae4a155d77a01ed29cfd97ddb7915ab40",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "ladder-port/src/math.rs",
+      "bytes": 2096,
+      "sha256": "cefdc1678429c15be80ab8c11de9093ada9fddfb245ef78843b646237b491e30",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "ladder-port/tests/catwalk_moon.rs",
+      "bytes": 45815,
+      "sha256": "ce0e504b24727b10f3bc657b3a93467e63ad3d708785a1da320ac21a2056c03a",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "ladder-port/tests/differential.rs",
+      "bytes": 2759,
+      "sha256": "fdba7ef04255c7e856e5dcdbe92527e8678014dcaff88eec88aa3cdbd4cf1f17",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "ladder-port/tests/original_ladders.rs",
+      "bytes": 9954,
+      "sha256": "f518ba09949b5780b9504a20c5f17b7b57e3e70d095f819585eb234e5eb78b83",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "ladder-port/tests/route_contact.rs",
+      "bytes": 7201,
+      "sha256": "b155915e7809d8c6a6fdff4f321c8fd5467b180080184848a371747cab77b9af",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "ladder-port/tests/route_probe_work.rs",
+      "bytes": 44998,
+      "sha256": "cb9fcd66533bb0069a33a364e6c8fa81e35fc2331e2568d4e6105b9d0c20ff32",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "launcher/Cargo.lock",
+      "bytes": 2678,
+      "sha256": "e25225f14903c9590f373ab1f4f17bd79fcad0f6dd8bde216b1aaafd465fcb96",
+      "origin": "public-stage authored code/dependency metadata"
+    },
+    {
+      "path": "launcher/Cargo.toml",
+      "bytes": 248,
+      "sha256": "bbcdf68c73ef6000a691c70de474012f8482cccd45bb8d0036e65ababbe5d07b",
+      "origin": "public-stage authored code/dependency metadata"
+    },
+    {
+      "path": "launcher/README.md",
+      "bytes": 8132,
+      "sha256": "93b4994e3587d5b8548050c37b87665e9a1db163b9316e5c3535b63a9c378408",
+      "origin": "public development documentation/configuration"
+    },
+    {
+      "path": "launcher/src/main.rs",
+      "bytes": 15622,
+      "sha256": "fd62c5d261802b90e265210a97a54644b8b974c25df2500e8592c93e8d5f1bd3",
+      "origin": "public-stage authored code/dependency metadata"
+    },
+    {
+      "path": "launcher/src/manifest.rs",
+      "bytes": 11916,
+      "sha256": "94221bb81ebdd24d46d5b183aa4a39ebfc32aaefadcfe4fe3cb044c5ce71b881",
+      "origin": "public-stage authored code/dependency metadata"
+    },
+    {
+      "path": "launcher/src/paths.rs",
+      "bytes": 4338,
+      "sha256": "e6610601b21a648edabb10a4449816c7415a80e45041579818dc2d7b3b602012",
+      "origin": "public-stage authored code/dependency metadata"
+    },
+    {
+      "path": "launcher/src/profile.rs",
+      "bytes": 2128,
+      "sha256": "4cb56273a0b5c9cbbe81b6823d3f470702fa50c149514e90d484cf58c3034b96",
+      "origin": "public-stage authored code/dependency metadata"
+    },
+    {
+      "path": "launcher/src/sha.rs",
+      "bytes": 2721,
+      "sha256": "606118361899e04e4ab4ad596489fce70381d4f90f8b26d565385fe952735f61",
+      "origin": "public-stage authored code/dependency metadata"
+    },
+    {
+      "path": "launcher/src/steam.rs",
+      "bytes": 7500,
+      "sha256": "6010feb6e49fa8bdfe01b56df746388b6d43d963dc4c7d087dbd5daf7f8a0cde",
+      "origin": "public-stage authored code/dependency metadata"
+    },
+    {
+      "path": "launcher/src/v81-fingerprint.json",
+      "bytes": 35609,
+      "sha256": "b01c952b066a4b82e473f372f1c7e9064d4727a97ef6b16e9a10fc9543335564",
+      "origin": "public-stage authored code/dependency metadata"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1449,
+      "sha256": "c4c48cd4bcdad8e6f349a74658425691e5ec871b2d9eba5adfc6082b5839f856",
+      "origin": "new public review documentation"
+    },
+    {
+      "path": "licenses/crates/adler2-2.0.1/LICENSE-0BSD",
+      "bytes": 665,
+      "sha256": "861399f8c21c042b110517e76dc6b63a2b334276c8cf17412fc3c8908ca8dc17",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/adler2-2.0.1/LICENSE-APACHE",
+      "bytes": 10860,
+      "sha256": "8ada45cd9f843acf64e4722ae262c622a2b3b3007c7310ef36ac1061a30f6adb",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/adler2-2.0.1/LICENSE-MIT",
+      "bytes": 1023,
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/allocator-api2-0.2.22/LICENSE-APACHE",
+      "bytes": 9899,
+      "sha256": "20fe7b00e904ed690e3b9fd6073784d3fc428141dbd10b81c01fd143d0797f58",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/allocator-api2-0.2.22/LICENSE-MIT",
+      "bytes": 1046,
+      "sha256": "36516aefdc84c5d5a1e7485425913a22dbda69eb1930c5e84d6ae4972b5194b9",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/approx-0.5.1/LICENSE",
+      "bytes": 11560,
+      "sha256": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/arrayvec-0.7.9/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/arrayvec-0.7.9/LICENSE-MIT",
+      "bytes": 1071,
+      "sha256": "4da95ec4ecb65b738d470b7d762894ad9c97da93e6cbfb18b570fc2c96f4b871",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/ash-0.38.0+1.3.281/LICENSE-APACHE",
+      "bytes": 9691,
+      "sha256": "0e8a410375e1ee5c75c6198b08b534fec6e5edef766cf971bab4a404542636ab",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/ash-0.38.0+1.3.281/LICENSE-MIT",
+      "bytes": 1047,
+      "sha256": "c733ccf8ab25df175a63d9d844677b98e3a5ab8f8de1c1616087e6868a7f948e",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/autocfg-1.5.2/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/autocfg-1.5.2/LICENSE-MIT",
+      "bytes": 1054,
+      "sha256": "27995d58ad5c1145c1a8cd86244ce844886958a35eb2b78c6b772748669999ac",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/bit-set-0.8.0/LICENSE-APACHE",
+      "bytes": 10850,
+      "sha256": "8173d5c29b4f956d532781d2b86e4e30f83e6b7878dce18c919451d6ba707c90",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/bit-set-0.8.0/LICENSE-MIT",
+      "bytes": 1071,
+      "sha256": "f51ac2c59a222f7476ce507ca879960e2b64ea64bb2786eefdbeb7b0b538d1b7",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/bit-vec-0.7.0/LICENSE-APACHE",
+      "bytes": 10850,
+      "sha256": "8173d5c29b4f956d532781d2b86e4e30f83e6b7878dce18c919451d6ba707c90",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/bit-vec-0.7.0/LICENSE-MIT",
+      "bytes": 1071,
+      "sha256": "f51ac2c59a222f7476ce507ca879960e2b64ea64bb2786eefdbeb7b0b538d1b7",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/bit-vec-0.8.0/LICENSE-APACHE",
+      "bytes": 10850,
+      "sha256": "8173d5c29b4f956d532781d2b86e4e30f83e6b7878dce18c919451d6ba707c90",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/bit-vec-0.8.0/LICENSE-MIT",
+      "bytes": 1071,
+      "sha256": "f51ac2c59a222f7476ce507ca879960e2b64ea64bb2786eefdbeb7b0b538d1b7",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/bitflags-2.13.2/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/bitflags-2.13.2/LICENSE-MIT",
+      "bytes": 1071,
+      "sha256": "6485b8ed310d3f0340bf1ad1f47645069ce4069dcc6bb46c7d5c6faf41de1fdb",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/bytemuck_derive-1.12.1/LICENSE-APACHE",
+      "bytes": 10398,
+      "sha256": "e3ba223bb1423f0aad8c3dfce0fe3148db48926d41e6fbc3afbbf5ff9e1c89cb",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/bytemuck_derive-1.12.1/LICENSE-MIT",
+      "bytes": 1110,
+      "sha256": "9df9ba60a11af705f2e451b53762686e615d86f76b169cf075c3237730dbd7e2",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/bytemuck_derive-1.12.1/LICENSE-ZLIB",
+      "bytes": 851,
+      "sha256": "84b34dd7608f7fb9b17bd588a6bf392bf7de504e2716f024a77d89f1b145a151",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/bytemuck-1.25.2/LICENSE-APACHE",
+      "bytes": 10398,
+      "sha256": "e3ba223bb1423f0aad8c3dfce0fe3148db48926d41e6fbc3afbbf5ff9e1c89cb",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/bytemuck-1.25.2/LICENSE-MIT",
+      "bytes": 1110,
+      "sha256": "9df9ba60a11af705f2e451b53762686e615d86f76b169cf075c3237730dbd7e2",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/bytemuck-1.25.2/LICENSE-ZLIB",
+      "bytes": 851,
+      "sha256": "84b34dd7608f7fb9b17bd588a6bf392bf7de504e2716f024a77d89f1b145a151",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/byteorder-1.5.1/COPYING",
+      "bytes": 126,
+      "sha256": "01c266bced4a434da0051174d6bee16a4c82cf634e2679b6155d40d75012390f",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/byteorder-1.5.1/LICENSE-MIT",
+      "bytes": 1081,
+      "sha256": "0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/cfg_aliases-0.2.2/LICENSE",
+      "bytes": 1076,
+      "sha256": "31b94860253d8ec7b4529f51901044d3b459d6292d996504a36b1bae3a36a812",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/cfg-if-1.0.5/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/cfg-if-1.0.5/LICENSE-MIT",
+      "bytes": 1057,
+      "sha256": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/codespan-reporting-0.12.0/LICENSE",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/core_maths-0.1.1/LICENSE",
+      "bytes": 1070,
+      "sha256": "9ebf8c4cc0b735ca13a766451f7b8097db3185975ceb2ba94b5abf439156a91f",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/cpal-0.16.0/LICENSE",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/crc32fast-1.5.6/LICENSE-APACHE",
+      "bytes": 11358,
+      "sha256": "c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/crc32fast-1.5.6/LICENSE-MIT",
+      "bytes": 1097,
+      "sha256": "61d383b05b87d78f94d2937e2580cce47226d17823c0430fbcad09596537efcf",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/crossbeam-0.8.5/LICENSE-APACHE",
+      "bytes": 10852,
+      "sha256": "6f712474a3e3be1386d2d0c29449850ea788da64d35cff0fc8799acf741e9ecd",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/crossbeam-0.8.5/LICENSE-MIT",
+      "bytes": 1099,
+      "sha256": "5734ed989dfca1f625b40281ee9f4530f91b2411ec01cb748223e7eb87e201ab",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/crossbeam-channel-0.5.17/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/crossbeam-channel-0.5.17/LICENSE-MIT",
+      "bytes": 1099,
+      "sha256": "5734ed989dfca1f625b40281ee9f4530f91b2411ec01cb748223e7eb87e201ab",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/crossbeam-channel-0.5.17/LICENSE-THIRD-PARTY",
+      "bytes": 33447,
+      "sha256": "b16db96b93b1d7cf7bea533f572091ec6bca3234fbe0a83038be772ff391a44c",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/crossbeam-deque-0.8.8/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/crossbeam-deque-0.8.8/LICENSE-MIT",
+      "bytes": 1099,
+      "sha256": "5734ed989dfca1f625b40281ee9f4530f91b2411ec01cb748223e7eb87e201ab",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/crossbeam-epoch-0.9.21/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/crossbeam-epoch-0.9.21/LICENSE-MIT",
+      "bytes": 1099,
+      "sha256": "5734ed989dfca1f625b40281ee9f4530f91b2411ec01cb748223e7eb87e201ab",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/crossbeam-queue-0.3.14/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/crossbeam-queue-0.3.14/LICENSE-MIT",
+      "bytes": 1099,
+      "sha256": "5734ed989dfca1f625b40281ee9f4530f91b2411ec01cb748223e7eb87e201ab",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/crossbeam-utils-0.8.23/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/crossbeam-utils-0.8.23/LICENSE-MIT",
+      "bytes": 1099,
+      "sha256": "5734ed989dfca1f625b40281ee9f4530f91b2411ec01cb748223e7eb87e201ab",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/cursor-icon-1.2.0/LICENSE-APACHE",
+      "bytes": 11346,
+      "sha256": "b59affd015e517ed998dd735757f9a3693643cd389609947ed54074234a10784",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/cursor-icon-1.2.0/LICENSE-MIT",
+      "bytes": 1059,
+      "sha256": "c138726a726ac37bae09d0f8a48e74e8e3aa8a8952fcd10fae0fb224cc1c05f1",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/cursor-icon-1.2.0/LICENSE-ZLIB",
+      "bytes": 844,
+      "sha256": "01e533bd94e8f1c32b2c2531e2c398de7d35d7804add3d574b4e1fe581d53537",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/dasp_sample-0.11.0/upstream/LICENSE-APACHE",
+      "bytes": 561,
+      "sha256": "756c8d2ab2dc24f256e1455b5f03937f4933d83d7bc9f2d55009fc962377d512",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/dasp_sample-0.11.0/upstream/LICENSE-MIT",
+      "bytes": 1087,
+      "sha256": "b1d6df41ed3aa96806e74c729444d7c121d90e6660a6aed01d298e03fde475a0",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/document-features-0.2.12/LICENSE-APACHE",
+      "bytes": 10280,
+      "sha256": "074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/document-features-0.2.12/LICENSE-MIT",
+      "bytes": 1082,
+      "sha256": "aa893340d14b9844625be6a50ac644169a01b52f0211cbf81b09e1874c8cd81d",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/downcast-rs-1.2.1/LICENSE-APACHE",
+      "bytes": 10850,
+      "sha256": "8173d5c29b4f956d532781d2b86e4e30f83e6b7878dce18c919451d6ba707c90",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/downcast-rs-1.2.1/LICENSE-MIT",
+      "bytes": 1073,
+      "sha256": "fb252fecf98d9af8f1d9201c5860319a514f5a8a24700dc84fc6ea287a7a4958",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/dpi-0.1.2/LICENSE",
+      "bytes": 11323,
+      "sha256": "6dc0e068dcf3a5bc8e054205b85b7720e1d49265bbc64bf515d2cf79197df69a",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/dpi-0.1.2/LICENSE-LIBM-MIT",
+      "bytes": 2444,
+      "sha256": "9eff396a99bafd208e7126602420d6864f6066c08b84485a5b032320a9c01997",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/either-1.19.0/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/either-1.19.0/LICENSE-MIT",
+      "bytes": 1043,
+      "sha256": "7576269ea71f767b99297934c0b2367532690f8c4badc695edf8e04ab6a1e545",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/ena-0.14.4/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/ena-0.14.4/LICENSE-MIT",
+      "bytes": 1071,
+      "sha256": "0621878e61f0d0fda054bcbe02df75192c28bde1ecc8289cbd86aeba2dd72720",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/equivalent-1.0.3/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/equivalent-1.0.3/LICENSE-MIT",
+      "bytes": 1049,
+      "sha256": "7365cc8878a1d7ce155a58c4ca09c3d7a6be413efa5334a80ea842912b669349",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/fdeflate-0.3.7/LICENSE-APACHE",
+      "bytes": 10174,
+      "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/fdeflate-0.3.7/LICENSE-MIT",
+      "bytes": 1036,
+      "sha256": "c77a4cf9da729987d0fe7ccd811e3bd27393914ddf3d23467c18cc22954513b3",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/flate2-1.1.11/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/flate2-1.1.11/LICENSE-MIT",
+      "bytes": 1062,
+      "sha256": "025436edff4cfcdde17a5811fdea78892d8482efd1abdec5a17872d07a4f2112",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/foldhash-0.1.5/LICENSE",
+      "bytes": 856,
+      "sha256": "b1181a40b2a7b25cf66fd01481713bc1005df082c53ef73e851e55071b102744",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/foldhash-0.2.0/LICENSE",
+      "bytes": 856,
+      "sha256": "b1181a40b2a7b25cf66fd01481713bc1005df082c53ef73e851e55071b102744",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/fontdue-0.9.5/LICENSE-APACHE",
+      "bytes": 10173,
+      "sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/fontdue-0.9.5/LICENSE-MIT",
+      "bytes": 1074,
+      "sha256": "a72354dd6206c20dff7c9fd45b137261e00a31f71ffb8fe67d5ca0c8170b5fd5",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/fontdue-0.9.5/LICENSE-ZLIB",
+      "bytes": 872,
+      "sha256": "d829cfa632d2a44fe9e303ff293add677ed70e4b8f5e2176aa7a19d0936e61ac",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/fontdue-0.9.5/licenses/rust-lang/libm",
+      "bytes": 1057,
+      "sha256": "42926e590380d9377ad083dcd5a7618b0952dac81a929244f84d43fb5619acdd",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/fontdue-0.9.5/licenses/xi-editor/xi-unicode",
+      "bytes": 11357,
+      "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/glam-0.30.10/LICENSE-APACHE",
+      "bytes": 10834,
+      "sha256": "be33ddb87a30fd321ab100e2d922cba512e50ec7a63d8e62e5bfc0798dd4b585",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/glam-0.30.10/LICENSE-MIT",
+      "bytes": 1023,
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/gpu-alloc-0.6.2/upstream/COPYING",
+      "bytes": 347,
+      "sha256": "12121dfa588677007848ab922a45a1e3248868f6ff063598fceb3141d7897314",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/gpu-alloc-0.6.2/upstream/license/APACHE",
+      "bytes": 569,
+      "sha256": "58317934bf818c379e4215fad7e8dfb6812edff32c9557b8b039343f69711e08",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/gpu-alloc-0.6.2/upstream/license/MIT",
+      "bytes": 1075,
+      "sha256": "f774bf68151714985324d90adbd59e8f271b7ba518608d871b6ba16464692879",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/gpu-alloc-types-0.3.1/upstream/COPYING",
+      "bytes": 347,
+      "sha256": "12121dfa588677007848ab922a45a1e3248868f6ff063598fceb3141d7897314",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/gpu-alloc-types-0.3.1/upstream/license/APACHE",
+      "bytes": 569,
+      "sha256": "58317934bf818c379e4215fad7e8dfb6812edff32c9557b8b039343f69711e08",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/gpu-alloc-types-0.3.1/upstream/license/MIT",
+      "bytes": 1075,
+      "sha256": "f774bf68151714985324d90adbd59e8f271b7ba518608d871b6ba16464692879",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/gpu-allocator-0.27.0/LICENSE-APACHE",
+      "bytes": 10845,
+      "sha256": "0178e21322b0e88aa3aeb3146f6a9611bc1f8df6d98bdfb34be28b9dd56a8107",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/gpu-allocator-0.27.0/LICENSE-MIT",
+      "bytes": 1065,
+      "sha256": "ad41be6cc6538b29b9346648f41432b5e460bad6be073b5eeaa41320ea2921dc",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/gpu-descriptor-0.3.2/upstream/COPYING",
+      "bytes": 352,
+      "sha256": "f72143f7e9d9fb8bd336b139fa22f825a299591c29f2f7338c5566347b137613",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/gpu-descriptor-0.3.2/upstream/license/APACHE",
+      "bytes": 574,
+      "sha256": "6bec8c944a6d4251be50ac86bb4ca360bcce5aea472505dee2800e160bf1cdbf",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/gpu-descriptor-0.3.2/upstream/license/MIT",
+      "bytes": 1080,
+      "sha256": "5226e27d5fbc683db56c52853cdb9d15b69abadb525a60f95c862c2dbd77cdc8",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/gpu-descriptor-types-0.2.0/upstream/COPYING",
+      "bytes": 352,
+      "sha256": "f72143f7e9d9fb8bd336b139fa22f825a299591c29f2f7338c5566347b137613",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/gpu-descriptor-types-0.2.0/upstream/license/APACHE",
+      "bytes": 574,
+      "sha256": "6bec8c944a6d4251be50ac86bb4ca360bcce5aea472505dee2800e160bf1cdbf",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/gpu-descriptor-types-0.2.0/upstream/license/MIT",
+      "bytes": 1080,
+      "sha256": "5226e27d5fbc683db56c52853cdb9d15b69abadb525a60f95c862c2dbd77cdc8",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/half-2.7.1/LICENSE-APACHE",
+      "bytes": 10173,
+      "sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/half-2.7.1/LICENSE-MIT",
+      "bytes": 1036,
+      "sha256": "508a77d2e7b51d98adeed32648ad124b7b30241a8e70b2e72c99f92d8e5874d1",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/hash32-0.3.1/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/hash32-0.3.1/LICENSE-MIT",
+      "bytes": 1058,
+      "sha256": "c986bcdb83103d4ddf58aeb7b5302359782e54dc4eea14a0cc27c62dcbd50729",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/hashbrown-0.15.5/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/hashbrown-0.15.5/LICENSE-MIT",
+      "bytes": 1060,
+      "sha256": "ff8f68cb076caf8cefe7a6430d4ac086ce6af2ca8ce2c4e5a2004d4552ef52a2",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/hashbrown-0.16.1/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/hashbrown-0.16.1/LICENSE-MIT",
+      "bytes": 1060,
+      "sha256": "ff8f68cb076caf8cefe7a6430d4ac086ce6af2ca8ce2c4e5a2004d4552ef52a2",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/hashbrown-0.17.2/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/hashbrown-0.17.2/LICENSE-MIT",
+      "bytes": 1060,
+      "sha256": "ff8f68cb076caf8cefe7a6430d4ac086ce6af2ca8ce2c4e5a2004d4552ef52a2",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/heapless-0.8.0/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/heapless-0.8.0/LICENSE-MIT",
+      "bytes": 1058,
+      "sha256": "035e70219855119df4273b3c5b97543ae82e0dd60c520416e759107c602f651b",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/hexf-parse-0.2.1/official/CC0-1.0-legalcode.txt",
+      "bytes": 7048,
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/indexmap-2.15.0/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/indexmap-2.15.0/LICENSE-MIT",
+      "bytes": 1049,
+      "sha256": "ecc269ef87fd38a1d98e30bfac9ba964a9dbd9315c3770fed98d4d7cb5882055",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/itoa-1.0.19/LICENSE-APACHE",
+      "bytes": 9723,
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/itoa-1.0.19/LICENSE-MIT",
+      "bytes": 1023,
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/libloading-0.8.9/LICENSE",
+      "bytes": 736,
+      "sha256": "b29f8b01452350c20dd1af16ef83b598fea3053578ccc1c7a0ef40e57be2620f",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/libm-0.2.16/LICENSE.txt",
+      "bytes": 14088,
+      "sha256": "3823dda7cf046602f4b4e77ec8e227863dc4736037cc85bb33d9f19febe16bb7",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/litrs-1.1.0/LICENSE-APACHE",
+      "bytes": 9723,
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/litrs-1.1.0/LICENSE-MIT",
+      "bytes": 1062,
+      "sha256": "7dc1552e88f49132cb358b1b962fc5e79fa42d70bcbb88c526d33e45b8e98036",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/lock_api-0.4.14/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/lock_api-0.4.14/LICENSE-MIT",
+      "bytes": 1071,
+      "sha256": "c9a75f18b9ab2927829a208fc6aa2cf4e63b8420887ba29cdb265d6619ae82d5",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/log-0.4.35/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/log-0.4.35/LICENSE-MIT",
+      "bytes": 1071,
+      "sha256": "6485b8ed310d3f0340bf1ad1f47645069ce4069dcc6bb46c7d5c6faf41de1fdb",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/matrixmultiply-0.3.11/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/matrixmultiply-0.3.11/LICENSE-MIT",
+      "bytes": 1159,
+      "sha256": "792d075c7bad6dac258a44e799eb64cbf465e24d9932d27669be08c5ec957e27",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/memchr-2.8.4/COPYING",
+      "bytes": 126,
+      "sha256": "01c266bced4a434da0051174d6bee16a4c82cf634e2679b6155d40d75012390f",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/memchr-2.8.4/LICENSE-MIT",
+      "bytes": 1081,
+      "sha256": "0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/miniz_oxide-0.8.9/LICENSE",
+      "bytes": 1213,
+      "sha256": "4108245a1f2df9d4e94df8abed5b4ba0759bb2f9b40a6b939f1be141077ae50b",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/miniz_oxide-0.8.9/LICENSE-APACHE.md",
+      "bytes": 10174,
+      "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/miniz_oxide-0.8.9/LICENSE-MIT.md",
+      "bytes": 1212,
+      "sha256": "799e9ca9d179295ef372f25d3769cdda7d25bb2668add6a6a1e22d1e4c678b8d",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/miniz_oxide-0.8.9/LICENSE-ZLIB.md",
+      "bytes": 984,
+      "sha256": "0a54e647fe54104658b5e563c04c6f9edf251710e47bce692e0bd990a4ddaa39",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/miniz_oxide-0.9.1/LICENSE",
+      "bytes": 1213,
+      "sha256": "4108245a1f2df9d4e94df8abed5b4ba0759bb2f9b40a6b939f1be141077ae50b",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/miniz_oxide-0.9.1/LICENSE-APACHE.md",
+      "bytes": 10174,
+      "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/miniz_oxide-0.9.1/LICENSE-MIT.md",
+      "bytes": 1212,
+      "sha256": "799e9ca9d179295ef372f25d3769cdda7d25bb2668add6a6a1e22d1e4c678b8d",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/miniz_oxide-0.9.1/LICENSE-ZLIB.md",
+      "bytes": 984,
+      "sha256": "0a54e647fe54104658b5e563c04c6f9edf251710e47bce692e0bd990a4ddaa39",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/naga-26.0.0/upstream/LICENSE.APACHE",
+      "bytes": 10173,
+      "sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/naga-26.0.0/upstream/LICENSE.MIT",
+      "bytes": 1078,
+      "sha256": "c7fea58d1cfe49634cd92e54fc10a9d871f4b275321a4cd8c09e449122caaeb4",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/nalgebra-0.33.3/LICENSE",
+      "bytes": 11548,
+      "sha256": "86ae51c591e742d80ce56823d35e2e176b53e38a99bd8499c85dae31ef4fe1f7",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/nalgebra-macros-0.2.2/LICENSE",
+      "bytes": 10,
+      "sha256": "1e881ecf2862d01e6e5bc2b861e46886d2a6fb01499c0c508a209a7271b13cf2",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/num-complex-0.4.6/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/num-complex-0.4.6/LICENSE-MIT",
+      "bytes": 1071,
+      "sha256": "6485b8ed310d3f0340bf1ad1f47645069ce4069dcc6bb46c7d5c6faf41de1fdb",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/num-derive-0.4.2/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/num-derive-0.4.2/LICENSE-MIT",
+      "bytes": 1071,
+      "sha256": "6485b8ed310d3f0340bf1ad1f47645069ce4069dcc6bb46c7d5c6faf41de1fdb",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/num-integer-0.1.47/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/num-integer-0.1.47/LICENSE-MIT",
+      "bytes": 1071,
+      "sha256": "6485b8ed310d3f0340bf1ad1f47645069ce4069dcc6bb46c7d5c6faf41de1fdb",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/num-rational-0.4.2/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/num-rational-0.4.2/LICENSE-MIT",
+      "bytes": 1071,
+      "sha256": "6485b8ed310d3f0340bf1ad1f47645069ce4069dcc6bb46c7d5c6faf41de1fdb",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/num-traits-0.2.19/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/num-traits-0.2.19/LICENSE-MIT",
+      "bytes": 1071,
+      "sha256": "6485b8ed310d3f0340bf1ad1f47645069ce4069dcc6bb46c7d5c6faf41de1fdb",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/once_cell-1.21.4/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/once_cell-1.21.4/LICENSE-MIT",
+      "bytes": 1023,
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/ordered-float-4.6.0/LICENSE-MIT",
+      "bytes": 1057,
+      "sha256": "f7715d38a3fa1b4ac97c5729740752505a39cb92ee83ab5b102aeb5eaa7cdea4",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/ordered-float-5.0.0/LICENSE-MIT",
+      "bytes": 1057,
+      "sha256": "f7715d38a3fa1b4ac97c5729740752505a39cb92ee83ab5b102aeb5eaa7cdea4",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/parking_lot_core-0.9.12/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/parking_lot_core-0.9.12/LICENSE-MIT",
+      "bytes": 1071,
+      "sha256": "c9a75f18b9ab2927829a208fc6aa2cf4e63b8420887ba29cdb265d6619ae82d5",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/parking_lot-0.12.5/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/parking_lot-0.12.5/LICENSE-MIT",
+      "bytes": 1071,
+      "sha256": "c9a75f18b9ab2927829a208fc6aa2cf4e63b8420887ba29cdb265d6619ae82d5",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/parry3d-0.17.6/LICENSE",
+      "bytes": 11347,
+      "sha256": "ceacfa4d7fa67df64ab09a56fe248c50a3bfc9bc00374d69bd74ad763b14b89c",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/paste-1.0.15/LICENSE-APACHE",
+      "bytes": 9723,
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/paste-1.0.15/LICENSE-MIT",
+      "bytes": 1023,
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/pin-project-lite-0.2.19/LICENSE-APACHE",
+      "bytes": 10174,
+      "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/pin-project-lite-0.2.19/LICENSE-MIT",
+      "bytes": 1023,
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/png-0.18.1/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/png-0.18.1/LICENSE-MIT",
+      "bytes": 1048,
+      "sha256": "eaf40297c75da471f7cda1f3458e8d91b4b2ec866e609527a13acfa93b638652",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/pollster-0.4.0/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/pollster-0.4.0/LICENSE-MIT",
+      "bytes": 1064,
+      "sha256": "cc02a53316678ca2575cc69d12daa7b1833935d4b7742c31fbab7bd74a481077",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/presser-0.3.1/LICENSE-APACHE",
+      "bytes": 10850,
+      "sha256": "8173d5c29b4f956d532781d2b86e4e30f83e6b7878dce18c919451d6ba707c90",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/presser-0.3.1/LICENSE-MIT",
+      "bytes": 1058,
+      "sha256": "090a294a492ab2f41388252312a65cf2f0e423330b721a68c6665ac64766753b",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/proc-macro2-1.0.107/LICENSE-APACHE",
+      "bytes": 9723,
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/proc-macro2-1.0.107/LICENSE-MIT",
+      "bytes": 1023,
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/profiling-1.0.18/upstream/LICENSE-APACHE",
+      "bytes": 10818,
+      "sha256": "10d30a673cd5e9349bdc02aeb48f14b3386d27d0da32df8f0a555d4aa16aa551",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/profiling-1.0.18/upstream/LICENSE-MIT",
+      "bytes": 1093,
+      "sha256": "c8167fdeeed46d3f244d3f85c5bf998ce889343691c32be2c61a8bc4b5c08333",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/quote-1.0.47/LICENSE-APACHE",
+      "bytes": 9723,
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/quote-1.0.47/LICENSE-MIT",
+      "bytes": 1023,
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/range-alloc-0.1.5/LICENSE.APACHE",
+      "bytes": 10173,
+      "sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/range-alloc-0.1.5/LICENSE.MIT",
+      "bytes": 1078,
+      "sha256": "ba00052102ed87948bb8822d6e1c496260c83042887b22bb5caad922ec025a60",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/rapier3d-0.22.0/LICENSE",
+      "bytes": 11548,
+      "sha256": "86ae51c591e742d80ce56823d35e2e176b53e38a99bd8499c85dae31ef4fe1f7",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/raw-window-handle-0.6.2/LICENSE-APACHE.md",
+      "bytes": 10174,
+      "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/raw-window-handle-0.6.2/LICENSE-MIT.md",
+      "bytes": 1064,
+      "sha256": "9c5a80639a57c1c945570e7ebbca0706305849ce3c098021325cca9db2f7acc4",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/raw-window-handle-0.6.2/LICENSE-ZLIB.md",
+      "bytes": 836,
+      "sha256": "ae895c8576e682f310fb70d93d9f99b1dd82872094c54a8f6cdfe2ca5c2d6ecb",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/rawpointer-0.2.1/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/rawpointer-0.2.1/LICENSE-MIT",
+      "bytes": 1043,
+      "sha256": "7576269ea71f767b99297934c0b2367532690f8c4badc695edf8e04ab6a1e545",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/renderdoc-sys-1.1.0/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/renderdoc-sys-1.1.0/LICENSE-MIT",
+      "bytes": 1057,
+      "sha256": "24b2f2eff5a7622e87162823e260f00c6dfbce0e26d585d3d28c785f1edc80ed",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/robust-1.2.0/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/robust-1.2.0/LICENSE-MIT",
+      "bytes": 1114,
+      "sha256": "ddb606a4226673241b8dedb155a25b271178d028a2bf74c90ee47fe495f4d9bc",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/rstar-0.12.2/upstream/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/rstar-0.12.2/upstream/LICENSE-MIT",
+      "bytes": 1072,
+      "sha256": "9b3a76c27bac8f3e0ff2d1f64f65941c50310ae3ff69318cea230bd4a36822c5",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/rustc-hash-1.1.0/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/rustc-hash-1.1.0/LICENSE-MIT",
+      "bytes": 1023,
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/rustc-hash-2.1.5/LICENSE-APACHE",
+      "bytes": 9722,
+      "sha256": "95bd3988beee069fa2848f648dab43cc6e0b2add2ad6bcb17360caf749802bcc",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/rustc-hash-2.1.5/LICENSE-MIT",
+      "bytes": 1022,
+      "sha256": "30fefc3a7d6a0041541858293bcbea2dde4caa4c0a5802f996a7f7e8c0085652",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/safe_arch-0.7.4/LICENSE-APACHE.md",
+      "bytes": 10398,
+      "sha256": "e3ba223bb1423f0aad8c3dfce0fe3148db48926d41e6fbc3afbbf5ff9e1c89cb",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/safe_arch-0.7.4/LICENSE-MIT.md",
+      "bytes": 1110,
+      "sha256": "e57011537d230b14e790f6666dc00816f7b371ebbd7da8a12491e51086fec278",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/safe_arch-0.7.4/LICENSE-ZLIB.md",
+      "bytes": 851,
+      "sha256": "c43b9a9b1387ed53d2c49263838261129a010e280e3a174a792242c3e2c98db9",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/scopeguard-1.2.0/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/scopeguard-1.2.0/LICENSE-MIT",
+      "bytes": 1097,
+      "sha256": "fb77f0a9c53e473abe5103c8632ef9f0f2874d4fb3f17cb2d8c661aab9cee9d7",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/serde_core-1.0.230/LICENSE-APACHE",
+      "bytes": 9723,
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/serde_core-1.0.230/LICENSE-MIT",
+      "bytes": 1023,
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/serde_derive-1.0.230/LICENSE-APACHE",
+      "bytes": 9723,
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/serde_derive-1.0.230/LICENSE-MIT",
+      "bytes": 1023,
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/serde_json-1.0.157/LICENSE-APACHE",
+      "bytes": 9723,
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/serde_json-1.0.157/LICENSE-MIT",
+      "bytes": 1023,
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/serde-1.0.230/LICENSE-APACHE",
+      "bytes": 9723,
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/serde-1.0.230/LICENSE-MIT",
+      "bytes": 1023,
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/simba-0.9.1/LICENSE",
+      "bytes": 11347,
+      "sha256": "ceacfa4d7fa67df64ab09a56fe248c50a3bfc9bc00374d69bd74ad763b14b89c",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/simd-adler32-0.3.10/LICENSE.md",
+      "bytes": 1078,
+      "sha256": "42a35170233e83e18856792e748de4c1ce4a63b2afce9a370c89ef3fe23f9f2d",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/slab-0.4.12/LICENSE",
+      "bytes": 1055,
+      "sha256": "8ce0830173fdac609dfb4ea603fdc002c2f4af0dc9b1a005653f5da9cf534b18",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/smallvec-1.16.7/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/smallvec-1.16.7/LICENSE-MIT",
+      "bytes": 1072,
+      "sha256": "0b28172679e0009b655da42797c03fd163a3379d5cfa67ba1f1655e974a2a1a9",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/smol_str-0.2.2/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/smol_str-0.2.2/LICENSE-MIT",
+      "bytes": 1023,
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/spade-2.15.1/LICENSE-APACHE",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/spade-2.15.1/LICENSE-MIT",
+      "bytes": 1064,
+      "sha256": "fc1a4c9482e823f450af4c85471ca6e58d1fd0b3bd0998be4547b1be4a5bc4af",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/spirv-0.3.0+sdk-1.3.268.0/upstream/LICENSE",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/stable_deref_trait-1.2.1/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/stable_deref_trait-1.2.1/LICENSE-MIT",
+      "bytes": 1056,
+      "sha256": "5e05b024f653a5ce199e77cbbbd42fb5553562ec714b819421ed0c3e552a75d7",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/static_assertions-1.1.0/LICENSE-APACHE",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/static_assertions-1.1.0/LICENSE-MIT",
+      "bytes": 1072,
+      "sha256": "ea084a2373ebc1f0902c09266e7bf25a05ab3814c1805bb017ffa7308f90c061",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/syn-2.0.119/LICENSE-APACHE",
+      "bytes": 9723,
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/syn-2.0.119/LICENSE-MIT",
+      "bytes": 1023,
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/syn-3.0.10/LICENSE-APACHE",
+      "bytes": 9723,
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/syn-3.0.10/LICENSE-MIT",
+      "bytes": 1023,
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/thiserror-1.0.69/LICENSE-APACHE",
+      "bytes": 9723,
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/thiserror-1.0.69/LICENSE-MIT",
+      "bytes": 1023,
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/thiserror-2.0.21/LICENSE-APACHE",
+      "bytes": 9723,
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/thiserror-2.0.21/LICENSE-MIT",
+      "bytes": 1023,
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/thiserror-impl-1.0.69/LICENSE-APACHE",
+      "bytes": 9723,
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/thiserror-impl-1.0.69/LICENSE-MIT",
+      "bytes": 1023,
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/thiserror-impl-2.0.21/LICENSE-APACHE",
+      "bytes": 9723,
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/thiserror-impl-2.0.21/LICENSE-MIT",
+      "bytes": 1023,
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/tracing-0.1.45/LICENSE",
+      "bytes": 1062,
+      "sha256": "898b1ae9821e98daf8964c8d6c7f61641f5f5aa78ad500020771c0939ee0dea1",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/tracing-core-0.1.37/LICENSE",
+      "bytes": 1062,
+      "sha256": "898b1ae9821e98daf8964c8d6c7f61641f5f5aa78ad500020771c0939ee0dea1",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/tracing-core-0.1.37/src/spin/LICENSE",
+      "bytes": 1085,
+      "sha256": "58545fed1565e42d687aecec6897d35c6d37ccb71479a137c0deb2203e125c79",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/ttf-parser-0.25.1/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/ttf-parser-0.25.1/LICENSE-MIT",
+      "bytes": 1061,
+      "sha256": "f3c9fe731c701ed77fd5fbaac573872af04dc5869385eb9bd5e3c73c42713814",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/typenum-1.20.1/LICENSE",
+      "bytes": 17,
+      "sha256": "db11fec9946737df39ca3898d9cd8c10ec6f6c3a884a6802b0ad0b81b4e8f23a",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/typenum-1.20.1/LICENSE-APACHE",
+      "bytes": 10835,
+      "sha256": "516b24e051bf5630880ebbd55c40a25ce9552ebaf8970a53e8976eb70e522406",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/typenum-1.20.1/LICENSE-MIT",
+      "bytes": 1083,
+      "sha256": "a825bd853ab71619a4923d7b4311221427848070ff44d990da39b0b274c1683f",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/unicode-ident-1.0.27/LICENSE-APACHE",
+      "bytes": 9723,
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/unicode-ident-1.0.27/LICENSE-MIT",
+      "bytes": 1023,
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/unicode-ident-1.0.27/LICENSE-UNICODE",
+      "bytes": 1995,
+      "sha256": "f7db81051789b729fea528a63ec4c938fdcb93d9d61d97dc8cc2e9df6d47f2a1",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/unicode-segmentation-1.14.0/COPYRIGHT",
+      "bytes": 321,
+      "sha256": "23860c2a7b5d96b21569afedf033469bab9fe14a1b24a35068b8641c578ce24d",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/unicode-segmentation-1.14.0/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/unicode-segmentation-1.14.0/LICENSE-MIT",
+      "bytes": 1071,
+      "sha256": "7b63ecd5f1902af1b63729947373683c32745c16a10e8e6292e2e2dcd7e90ae0",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/unicode-width-0.2.3/COPYRIGHT",
+      "bytes": 321,
+      "sha256": "23860c2a7b5d96b21569afedf033469bab9fe14a1b24a35068b8641c578ce24d",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/unicode-width-0.2.3/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/unicode-width-0.2.3/LICENSE-MIT",
+      "bytes": 1071,
+      "sha256": "7b63ecd5f1902af1b63729947373683c32745c16a10e8e6292e2e2dcd7e90ae0",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/wgpu-26.0.1/LICENSE.APACHE",
+      "bytes": 17,
+      "sha256": "93322bf14207312d2ac79c0dc02f97f4592bc3c72d9e1a4f6012c21a0f6d816d",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/wgpu-26.0.1/LICENSE.MIT",
+      "bytes": 14,
+      "sha256": "10b693f4060285108e21fbca779818813849a4bb52101b6ec0512e4b0750ba64",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/wgpu-26.0.1/upstream/LICENSE.APACHE",
+      "bytes": 10173,
+      "sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/wgpu-26.0.1/upstream/LICENSE.MIT",
+      "bytes": 1078,
+      "sha256": "c7fea58d1cfe49634cd92e54fc10a9d871f4b275321a4cd8c09e449122caaeb4",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/wgpu-core-26.0.1/LICENSE.APACHE",
+      "bytes": 17,
+      "sha256": "93322bf14207312d2ac79c0dc02f97f4592bc3c72d9e1a4f6012c21a0f6d816d",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/wgpu-core-26.0.1/LICENSE.MIT",
+      "bytes": 14,
+      "sha256": "10b693f4060285108e21fbca779818813849a4bb52101b6ec0512e4b0750ba64",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/wgpu-core-26.0.1/upstream/LICENSE.APACHE",
+      "bytes": 10173,
+      "sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/wgpu-core-26.0.1/upstream/LICENSE.MIT",
+      "bytes": 1078,
+      "sha256": "c7fea58d1cfe49634cd92e54fc10a9d871f4b275321a4cd8c09e449122caaeb4",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/wgpu-core-deps-windows-linux-android-26.0.0/upstream/LICENSE.APACHE",
+      "bytes": 10173,
+      "sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/wgpu-core-deps-windows-linux-android-26.0.0/upstream/LICENSE.MIT",
+      "bytes": 1078,
+      "sha256": "c7fea58d1cfe49634cd92e54fc10a9d871f4b275321a4cd8c09e449122caaeb4",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/wgpu-hal-26.0.6/LICENSE.APACHE",
+      "bytes": 10173,
+      "sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/wgpu-hal-26.0.6/LICENSE.MIT",
+      "bytes": 1078,
+      "sha256": "c7fea58d1cfe49634cd92e54fc10a9d871f4b275321a4cd8c09e449122caaeb4",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/wgpu-types-26.0.0/LICENSE.APACHE",
+      "bytes": 17,
+      "sha256": "93322bf14207312d2ac79c0dc02f97f4592bc3c72d9e1a4f6012c21a0f6d816d",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/wgpu-types-26.0.0/LICENSE.MIT",
+      "bytes": 14,
+      "sha256": "10b693f4060285108e21fbca779818813849a4bb52101b6ec0512e4b0750ba64",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/wgpu-types-26.0.0/upstream/LICENSE.APACHE",
+      "bytes": 10173,
+      "sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/wgpu-types-26.0.0/upstream/LICENSE.MIT",
+      "bytes": 1078,
+      "sha256": "c7fea58d1cfe49634cd92e54fc10a9d871f4b275321a4cd8c09e449122caaeb4",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/wide-0.7.33/LICENSE-ZLIB.md",
+      "bytes": 851,
+      "sha256": "c43b9a9b1387ed53d2c49263838261129a010e280e3a174a792242c3e2c98db9",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/windows_x86_64_gnu-0.52.6/license-apache-2.0",
+      "bytes": 11351,
+      "sha256": "c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/windows_x86_64_gnu-0.52.6/license-mit",
+      "bytes": 1141,
+      "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/windows-0.54.0/license-apache-2.0",
+      "bytes": 11351,
+      "sha256": "c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/windows-0.54.0/license-mit",
+      "bytes": 1141,
+      "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/windows-0.58.0/license-apache-2.0",
+      "bytes": 11351,
+      "sha256": "c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/windows-0.58.0/license-mit",
+      "bytes": 1141,
+      "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/windows-core-0.54.0/license-apache-2.0",
+      "bytes": 11351,
+      "sha256": "c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/windows-core-0.54.0/license-mit",
+      "bytes": 1141,
+      "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/windows-core-0.58.0/license-apache-2.0",
+      "bytes": 11351,
+      "sha256": "c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/windows-core-0.58.0/license-mit",
+      "bytes": 1141,
+      "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/windows-implement-0.58.0/license-apache-2.0",
+      "bytes": 11351,
+      "sha256": "c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/windows-implement-0.58.0/license-mit",
+      "bytes": 1141,
+      "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/windows-interface-0.58.0/license-apache-2.0",
+      "bytes": 11351,
+      "sha256": "c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/windows-interface-0.58.0/license-mit",
+      "bytes": 1141,
+      "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/windows-link-0.2.1/license-apache-2.0",
+      "bytes": 11351,
+      "sha256": "c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/windows-link-0.2.1/license-mit",
+      "bytes": 1141,
+      "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/windows-result-0.1.2/license-apache-2.0",
+      "bytes": 11351,
+      "sha256": "c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/windows-result-0.1.2/license-mit",
+      "bytes": 1141,
+      "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/windows-result-0.2.0/license-apache-2.0",
+      "bytes": 11351,
+      "sha256": "c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/windows-result-0.2.0/license-mit",
+      "bytes": 1141,
+      "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/windows-strings-0.1.0/license-apache-2.0",
+      "bytes": 11351,
+      "sha256": "c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/windows-strings-0.1.0/license-mit",
+      "bytes": 1141,
+      "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/windows-sys-0.52.0/license-apache-2.0",
+      "bytes": 11351,
+      "sha256": "c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/windows-sys-0.52.0/license-mit",
+      "bytes": 1141,
+      "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/windows-targets-0.52.6/license-apache-2.0",
+      "bytes": 11351,
+      "sha256": "c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/windows-targets-0.52.6/license-mit",
+      "bytes": 1141,
+      "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/winit-0.30.13/LICENSE",
+      "bytes": 11323,
+      "sha256": "6dc0e068dcf3a5bc8e054205b85b7720e1d49265bbc64bf515d2cf79197df69a",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/zerocopy-0.8.66/LICENSE-APACHE",
+      "bytes": 11350,
+      "sha256": "9d185ac6703c4b0453974c0d85e9eee43e6941009296bb1f5eb0b54e2329e9f3",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/zerocopy-0.8.66/LICENSE-BSD",
+      "bytes": 1275,
+      "sha256": "83c1763356e822adde0a2cae748d938a73fdc263849ccff6b27776dff213bd32",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/zerocopy-0.8.66/LICENSE-MIT",
+      "bytes": 1060,
+      "sha256": "1a2f5c12ddc934d58956aa5dbdd3255fe55fd957633ab7d0d39e4f0daa73f7df",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/zerocopy-derive-0.8.66/LICENSE-APACHE",
+      "bytes": 11350,
+      "sha256": "9d185ac6703c4b0453974c0d85e9eee43e6941009296bb1f5eb0b54e2329e9f3",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/zerocopy-derive-0.8.66/LICENSE-BSD",
+      "bytes": 1275,
+      "sha256": "83c1763356e822adde0a2cae748d938a73fdc263849ccff6b27776dff213bd32",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/zerocopy-derive-0.8.66/LICENSE-MIT",
+      "bytes": 1060,
+      "sha256": "1a2f5c12ddc934d58956aa5dbdd3255fe55fd957633ab7d0d39e4f0daa73f7df",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/crates/zmij-1.0.23/LICENSE-MIT",
+      "bytes": 1023,
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+      "origin": "upstream license/notice exact bytes"
+    },
+    {
+      "path": "licenses/manifest.json",
+      "bytes": 199164,
+      "sha256": "935c8596a34b337aff29f2fd07b8212be5b0d0429a87c86956616f27c11e810e",
+      "origin": "public review metadata (see NOTICE)"
+    },
+    {
+      "path": "licenses/README.md",
+      "bytes": 751,
+      "sha256": "964aec3c6717b025c79030ceccfaba7c226ee82ed86c6eb0953e603725603fcd",
+      "origin": "public development documentation/configuration"
+    },
+    {
+      "path": "menu/Cargo.lock",
+      "bytes": 2675,
+      "sha256": "34f6e683e0a079a60bc6321ecdf82633111da5ccf5ac38aa9dd905d028f77bbc",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "menu/Cargo.toml",
+      "bytes": 190,
+      "sha256": "833f8c87762e007c9ebea9a3d6df64af889b8dfcd66bb2648336743d80c0ca7f",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "menu/examples/project_home.rs",
+      "bytes": 580,
+      "sha256": "a381af17eef684ebb8db52b1caf674a0dbdd8c157ad961d9559636ff04944de9",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "menu/src/draw.rs",
+      "bytes": 18448,
+      "sha256": "25786771bb51d07ec71ccdb20ba13e61563c1f53384add89752c493acb6e1f8b",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "menu/src/hud_sprite.rs",
+      "bytes": 17415,
+      "sha256": "453fbec898ee2c2b7cf86ef2866f944f8f955fa48ceb380c2bd9bcd0ae79cb4c",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "menu/src/hud_tmp.rs",
+      "bytes": 27184,
+      "sha256": "a5dda9b72e6e97f053518bb0349b2e5ffcf55f9092ab3b48b9575682206c9bcf",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "menu/src/lib.rs",
+      "bytes": 18785,
+      "sha256": "f1f0e97af504b68f19ec2172eec8991cd1c2c698ddfa8ba98e94a68b10185196",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "menu/src/native.rs",
+      "bytes": 32199,
+      "sha256": "a9c5db9966aeda97b95982d9d846fb645cbb76bbd31febb5491807458a114537",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "menu/src/visor_hud.rs",
+      "bytes": 10357,
+      "sha256": "b1d8df64b9f45c303008232005ce0de6a03d6912a7028e3d6fb27fced87ac1e7",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "menu/tests/draw.rs",
+      "bytes": 3962,
+      "sha256": "39469e639a8dca4dca9e9bed74fe62ba4a536b9dadd308d5c035b24a85b6a309",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "menu/tests/flows.rs",
+      "bytes": 4725,
+      "sha256": "a947843b0606411e29d0074e498989f9db841db85d49dce4cc653023a5d5281f",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "menu/tests/hud_sprite.rs",
+      "bytes": 6559,
+      "sha256": "8dde6c616396063c2557dd9a971cb1f416cb23fcb87c9705ba7ee5239a458faf",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "menu/tests/hud_tmp.rs",
+      "bytes": 11166,
+      "sha256": "524909bfebfdc02dac16a3c90114af1b1e6bdfc2cd8b685ad99f54fa48c3b777",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "menu/tests/native_settings.rs",
+      "bytes": 12221,
+      "sha256": "05a21da460f2949fa46d530b67f717644b227ec37f70c933d07a6e61c1977c82",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "menu/tests/original.rs",
+      "bytes": 2533,
+      "sha256": "fd2e8f2273cc3bf86acefa60e549c0b229cdca1eb9c369a2c62867a8352b67c9",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "menu/tests/world_settings.rs",
+      "bytes": 2007,
+      "sha256": "9af4d5e1e0ad514ec3231569761616ea179dc10563685a878abe89768fe1d85c",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "mission-flow/Cargo.lock",
+      "bytes": 2813,
+      "sha256": "3fdddf51792df3d200602e93c0765b13885df2e434c1439377c21d51784c7ed6",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "mission-flow/Cargo.toml",
+      "bytes": 268,
+      "sha256": "f561ec34b6a4d52a7eec32ba13142031b7897b6161b35cfa9d11cdc42fc14b6f",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "mission-flow/src/assets.rs",
+      "bytes": 9702,
+      "sha256": "373a946e284c0b6e6744548d208502b4af8898a13533929f4ba49fc7858364ab",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "mission-flow/src/dropship.rs",
+      "bytes": 12217,
+      "sha256": "2e137eaf6c3ab775d87722913e2c2aba01914e64371fe3d760e2fe6a0baf98db",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "mission-flow/src/landing.rs",
+      "bytes": 5429,
+      "sha256": "1aa0493a69af6e1272011989a01fd995c89a90a7a7f8cb7b2f84ea3faba23ff1",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "mission-flow/src/lib.rs",
+      "bytes": 226,
+      "sha256": "84b8dc8afe43f1debba30a8658405d009485f4fbed3c63faf27c8c39a0e00bb8",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "mission-flow/src/main.rs",
+      "bytes": 5495,
+      "sha256": "300a26dda3d7dcbd5a9b362336830a4b306cf29537cde50575ace95162294126",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "mission-flow/tests/compare.rs",
+      "bytes": 17913,
+      "sha256": "ce06eef18b5f0b4c6e4b5f0a22a152e01a02bd596fabb3bad0f1d26ec761a95e",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "mission-session/Cargo.lock",
+      "bytes": 3381,
+      "sha256": "f23d727e032e7c2a3cdb825e0750802589c33ec52be8fdca54a4db32138e016b",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "mission-session/Cargo.toml",
+      "bytes": 413,
+      "sha256": "18e0f5584e70586f4155dbe7babbde85cdd1e1791e36e1174ea9c6b9f4d25578",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "mission-session/src/assets.rs",
+      "bytes": 17405,
+      "sha256": "c2b74e54a554cc6c2bd7cc30e6818e5ae3dc0869d46246a7ccb8c9c7037c3ded",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "mission-session/src/continuation.rs",
+      "bytes": 13267,
+      "sha256": "387daa310d6db89b4e7c8c156d7894196b7442344597f889fbe07a346b61490e",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "mission-session/src/departure.rs",
+      "bytes": 30643,
+      "sha256": "78cd227cea62dddedde3116e1df643bd8c81385c608de5d13e1a3a672375af16",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "mission-session/src/lib.rs",
+      "bytes": 28463,
+      "sha256": "8686ca6847bb2fa672644dd73ebb784d9a5c278c3b3cfab0f0104b230faef34c",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "mission-session/src/main.rs",
+      "bytes": 1032,
+      "sha256": "9d194c442b9867a5bef4acda351fb4a2664d68de0600917596a5b80e21008f1c",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "mission-session/src/replay.rs",
+      "bytes": 4024,
+      "sha256": "f9a0cdb89341495174f0d126d5122fbe2b05c5f63c2afcb9a0f6aea84ac6f2b4",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "mission-session/src/smart.rs",
+      "bytes": 12792,
+      "sha256": "db1f7dfca98b915c753cd4843cdb43379cd8170f69dbe0364cc7abd25eef9254",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "mission-session/tests/departure.rs",
+      "bytes": 17693,
+      "sha256": "575163cf731b834d5b553c912eb31aa5e50a7adb607d7ec7cab7a94f15b581f3",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "mission-session/tests/march.rs",
+      "bytes": 990,
+      "sha256": "58ffa90e972813834174a6b60770cf012dcb698f9cb523620af0f904c619600b",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "mission-session/tests/session.rs",
+      "bytes": 8423,
+      "sha256": "3db36152d613b82fcc497baf44576548069ea5f6d7ba7b7a5f8fc2e025e551be",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "mission-session/tests/two_mesh_moons.rs",
+      "bytes": 2171,
+      "sha256": "7af0c46b79adeeee7ab826194046fa20211010ad6f64295313df9656818f7f5f",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "mod-bridge/Cargo.lock",
+      "bytes": 17950,
+      "sha256": "98a0262d26f119d005fb1dd0653eacea41d11a340692804c8abe83ba9554e2e7",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "mod-bridge/Cargo.toml",
+      "bytes": 488,
+      "sha256": "afa2bf71b6d1cba3601044c8c81446e1117ab555f754d0f9acc87a5e374216ce",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "mod-bridge/examples/check-profile.rs",
+      "bytes": 703,
+      "sha256": "031a10e1b2e3c06d9687bf727f72abdbfb185f2bc35bf745d82f26383d72355b",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "mod-bridge/managed/Entry.cs",
+      "bytes": 7236,
+      "sha256": "a1527d584036462d0a7b1e8bf7e3a09b5b0c96e28c17580154bff1a842774ee4",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "mod-bridge/managed/Lre.Original.TrustedFixture.csproj",
+      "bytes": 1346,
+      "sha256": "5ca553a816530a1c484fa2abe34b01342bcdbddddc1b51da47f09fc7f2037faa",
+      "origin": "public-stage authored code/dependency metadata"
+    },
+    {
+      "path": "mod-bridge/managed/Terminal.cs",
+      "bytes": 6391,
+      "sha256": "fbdf4f819c8426a895726c802c4755255861e6405c89f0250c84676bb55e1f57",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "mod-bridge/src/command_bus.rs",
+      "bytes": 3416,
+      "sha256": "e0db80180dc6c49ce282eeff12c89a8a7134e404f4032a3f9fc6a018f5d2a59f",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "mod-bridge/src/host.rs",
+      "bytes": 2869,
+      "sha256": "cce05cadc5a133efdfa90ad191ee00b8b008cb3a69f6f8ef641bb230144caeea",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "mod-bridge/src/lib.rs",
+      "bytes": 12660,
+      "sha256": "098b23fd183470ffa5b0daaaeec2819a219255394dc6ec48e13ba70b8da27445",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "mod-bridge/src/live_snapshot.rs",
+      "bytes": 3613,
+      "sha256": "2b92ecc1cd76488d66aa25459d3a641e95a15fccbd039b28cc2b69220f69353a",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "mod-bridge/src/main.rs",
+      "bytes": 8582,
+      "sha256": "cbe89515cc444f7f602cf3f48c0fc57f779b24445da1618c030cb0a20bd89810",
+      "origin": "public-stage authored code/dependency metadata"
+    },
+    {
+      "path": "mod-bridge/src/pinned_runtime.rs",
+      "bytes": 12418,
+      "sha256": "ffa7757add3195e8a9950d2ed95d067e7823f13fa0bbe5bf5e99cb20b2830275",
+      "origin": "public-stage authored code/dependency metadata"
+    },
+    {
+      "path": "mod-bridge/src/profile.rs",
+      "bytes": 15939,
+      "sha256": "ce116649b936b54a9fbd717df748431c26372f08861ca39885730daab56727ad",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "mod-bridge/src/terminal_host.rs",
+      "bytes": 12206,
+      "sha256": "5fe95d90479929715e15be6f650b261e0829e42050c5270f2bea3a030cb9e17b",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "mod-bridge/tests/terminal_host.rs",
+      "bytes": 4051,
+      "sha256": "2907540ebc5ce423cd0f730d4f27dd48929cbb7b63d0e5c21901f4cba7151e75",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "movement/Cargo.lock",
+      "bytes": 2679,
+      "sha256": "a39eeed26272923109184a2ebf29fbc4f8ff16d8bfd22ab8a6acad8fbaa714eb",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "movement/Cargo.toml",
+      "bytes": 195,
+      "sha256": "3fc6f84cfd4bc81a4a6854e6ba7befc4e26023eef9d3a2113faa41c146dfe179",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "movement/src/assets.rs",
+      "bytes": 1658,
+      "sha256": "0b7d0333ecddad98d584cf8be6d08000dc408d32f4743770ef3667a6c4056530",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "movement/src/first_person_skin.rs",
+      "bytes": 9070,
+      "sha256": "968d09c1a904d3bacedd49102c26334e65356d1a908807847123900920d3b4d7",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "movement/src/first_person.rs",
+      "bytes": 3739,
+      "sha256": "f71fbc6e2443735b436eef688b7a8cbd5b86bab3deba07db0d78d408706ca9c5",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "movement/src/lib.rs",
+      "bytes": 8562,
+      "sha256": "ab46660a106b13e1967253ab38eee00fb8d209b9b5207a658767eb634c356fd9",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "movement/src/main.rs",
+      "bytes": 2052,
+      "sha256": "73fb3da8b5815536679aa9a885e15dc01fa27faf18f2487cbe721fd620fe8199",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "movement/src/vitals.rs",
+      "bytes": 7616,
+      "sha256": "3ba7efe1c3fd9478085a6f398a75d775653d42ff6f62d6a6df4474f117e301f4",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "movement/tests/compare.rs",
+      "bytes": 7385,
+      "sha256": "ea04c0a8e4f22826d281101fea9e780175c11f343ae2ef4d693f22bc22c20c51",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "NOTICE",
+      "bytes": 802,
+      "sha256": "00dc3092b3deee6ceff2b003e282c6bec8fe1cbe8824b38e7c5514c64b8b9e52",
+      "origin": "new public review documentation"
+    },
+    {
+      "path": "physics/Cargo.lock",
+      "bytes": 15248,
+      "sha256": "bfc71224a139d091c54d5262bce0d9f7b0469215a7d325561aa7a183d2af974d",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "physics/Cargo.toml",
+      "bytes": 272,
+      "sha256": "6c75b0fa4d46c22eefd46b7aa8971fa5ab561762cf36825000cab401cb601e51",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "physics/examples/inspect_door.rs",
+      "bytes": 1826,
+      "sha256": "7fe0c2e2edb1fd59303206843ba86d340ffadd3f78b0570dd968742185456856",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "physics/examples/inspect_experimentation.rs",
+      "bytes": 4498,
+      "sha256": "bca33602c0ad160cd95c579a1b4e65b36dc50eb644f59698ee276ddb211724b8",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "physics/examples/inspect_ship.rs",
+      "bytes": 4005,
+      "sha256": "1160567a01f7b6efd25c44026039315b20de7ed41b8915fea46c357be2cc5ab6",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "physics/examples/march_tree_probe.rs",
+      "bytes": 1858,
+      "sha256": "dc271b8f52ee464110dbe5568bfacf3242820a61cdd92225b69e49db67df7696",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "physics/examples/mesh_moon_departure_profile.rs",
+      "bytes": 2164,
+      "sha256": "08fb79ff5257e510f65e340936d0f86361e5c6970a6d25d000439ef1b23d582f",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "physics/examples/query_benchmark.rs",
+      "bytes": 4808,
+      "sha256": "d106e2623b0d219db65374b34d302288baa8974223ec9b3b024c32582e6c1a71",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "physics/src/additional_terrain.rs",
+      "bytes": 2649,
+      "sha256": "b95effaeb6ef0ed5d960a40d570b0ad75ddabcb4aac4fd0f966de508937b5943",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "physics/src/authored_sensor.rs",
+      "bytes": 2415,
+      "sha256": "c1c691faaea80b979ec4414b7a7607fa37453c48d7e7291a76f5e5c6416941e1",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "physics/src/company_counter.rs",
+      "bytes": 2578,
+      "sha256": "b70fc6ec0e61b6f736826769855ba30e3e7c712220fa090c33d9de93a78eceef",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "physics/src/departure.rs",
+      "bytes": 36994,
+      "sha256": "bac8368bc383af2a8fec5874555766cf94e34a0ca2da1a2cb61012a37736511a",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "physics/src/door.rs",
+      "bytes": 14947,
+      "sha256": "35229e00057f2798eb8c38d640641f3db80a608e4043b943704569e892f7984e",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "physics/src/lib.rs",
+      "bytes": 51747,
+      "sha256": "10637f62a02f2479dc952252422edb3768f71296a4c2f56bcdc7ec42d265dd21",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "physics/src/march.rs",
+      "bytes": 3995,
+      "sha256": "6b61628bfdc3d7e01aef3756f176f4043507c08da394a35db65b94785ce79449",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "physics/src/supply.rs",
+      "bytes": 6763,
+      "sha256": "fde24bd74755cc87688f45a4be8a2be6593bb2b5d44866150545f6c1b1debcb6",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "physics/tests/original_door.rs",
+      "bytes": 5953,
+      "sha256": "95050cdf2ff6e20119d01338325eff3dca675046d7e9f6b30e70fe65ea47987f",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "physics/tests/original_experimentation.rs",
+      "bytes": 8262,
+      "sha256": "7abaf773e0b846c096afba46e37fe442e42cba093b296338f4915f114411d673",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "physics/tests/original_hangar.rs",
+      "bytes": 9568,
+      "sha256": "db96ec915499af433c14f1bc351fbdd160f7e91d92f68638fb8797e0007c5d9c",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "physics/tests/original_march.rs",
+      "bytes": 1470,
+      "sha256": "83be5536dd48f338955dcb59cd594cbd9e9efe547141d4883fffc4ddc7607a61",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "physics/tests/two_mesh_moons.rs",
+      "bytes": 1175,
+      "sha256": "a6b09809a5fd70215e50940454baf07f490bde4fb6249c43a41346d3bbdf6b72",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "physics/tests/two_original_terrain_moons.rs",
+      "bytes": 3623,
+      "sha256": "9540769a2ae3f161dbeb921fa5cf7861af90c5facadfdad120557ccc7d8fd7c4",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "player-animator/Cargo.lock",
+      "bytes": 2686,
+      "sha256": "49d43cca42121a52d70199801eb72c2eadeeba27cd9193401dfdb1b721e92b84",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "player-animator/Cargo.toml",
+      "bytes": 202,
+      "sha256": "727f528e6e45d552ad7517efe47b0b6ad2b96311ac1370a9eb5f434f445b1f6b",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "player-animator/src/crawler.rs",
+      "bytes": 7846,
+      "sha256": "2aae077bbce22c4c5785740628f7994ffe00ee1568a033dedfeaefd5703fb6a8",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "player-animator/src/graph.rs",
+      "bytes": 17480,
+      "sha256": "0f4ec55f1e37b2ae52db4ca44b80d25a0bf817bd5de2cfa0e98c7e1cde2e17b6",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "player-animator/src/lib.rs",
+      "bytes": 14418,
+      "sha256": "961638bcc673464252959d8576c3212d915432dff6f38b84dbe46981675f6689",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "player-animator/src/markers.rs",
+      "bytes": 16360,
+      "sha256": "b48f83979b7e3ef9a255dc32db23af02d3bcd51f75b59b3bf2a2ad59a2957efb",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "player-animator/src/movement_edges.rs",
+      "bytes": 4200,
+      "sha256": "c501ec3edf33a70d6f101bbf7f8592c9dd12dbc906c6d0fe3b85df08f1e33d2b",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "player-animator/src/playback.rs",
+      "bytes": 19058,
+      "sha256": "4aee99ef2471ff6b401f7986804976e32c249da28be031e38c331b9d1dde2c40",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "player-animator/tests/crawler.rs",
+      "bytes": 4042,
+      "sha256": "21ef1292433360214c7764c9b6599b257e2b288c053c60836aa075b7f27d59cd",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "player-animator/tests/parity.rs",
+      "bytes": 10537,
+      "sha256": "01bbbd547fc2415f69a95bbd199a08792f606531f742a6c70a0662098bae1585",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "player-animator/tests/playback.rs",
+      "bytes": 13079,
+      "sha256": "507e1b1e59f32b79829cb9146bdfb9cbc7c87311811d2a013564e8c81901c485",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "player-animator/tests/source_graph.rs",
+      "bytes": 7362,
+      "sha256": "0ff116a5cdbe948bbdc4b9114adc42bf295fec80722701ed2a48bddd36edb292",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "progress-save/Cargo.lock",
+      "bytes": 2684,
+      "sha256": "bf75b09d2ae2cd0c95c2f55997572b0d7852f87ce06a7f6620b6628aa182a3cb",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "progress-save/Cargo.toml",
+      "bytes": 179,
+      "sha256": "63f049ae5655137ac6e2fe468280031bf3855f931f537551e9eb7b0fe3718750",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "progress-save/src/assets.rs",
+      "bytes": 2128,
+      "sha256": "d5579eeffb7f857ec1ee2c12695694266b5c43574f31c0e29b49d0c5fd47245b",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "progress-save/src/lib.rs",
+      "bytes": 15215,
+      "sha256": "90377c5405ce8190c6908634041213be6044c498e0fb09fb7e8863ec6c9965fe",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "progress-save/src/main.rs",
+      "bytes": 1030,
+      "sha256": "f640c7f85ee962b3258aeca8c692e93a8050a1d813a572b282d75d7d39265b3c",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "progress-save/src/orbit.rs",
+      "bytes": 28134,
+      "sha256": "8fd64785ebca02dbdf17fc49e5174229dbfa6807723d2a8811b01da313f498fa",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "progress-save/src/settlement.rs",
+      "bytes": 1967,
+      "sha256": "3462b653bd32428f094571a84131ad5498150c75d4c59eca94d21741c02e7717",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "progress-save/src/store.rs",
+      "bytes": 10539,
+      "sha256": "0426207a3e2110fb2744637763cbae057b771dc1cb79bf0392efb4e9c8223816",
+      "origin": "public-stage authored code/dependency metadata"
+    },
+    {
+      "path": "progress-save/tests/assets.rs",
+      "bytes": 1150,
+      "sha256": "ae1f9bb21a7127c185d8b89b37e6fae05f4f3fa0b5e11054ca3cc7290244e9bc",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "progress-save/tests/atomic.rs",
+      "bytes": 3798,
+      "sha256": "28dbd362e1d452fe39d93714da6b7725fb219338f30d0e274a6a52efa6544faa",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "progress-save/tests/item_integrity.rs",
+      "bytes": 1740,
+      "sha256": "9b14706789554dc002eea11f401b508e07cf308d05007723b13d667b65c2f2f8",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "progress-save/tests/orbit.rs",
+      "bytes": 23991,
+      "sha256": "62c8ed11df061f519a8735ee75f6a0066a2b5cdd6fea4714dce267b742184bb9",
+      "origin": "authored source candidate; one negative absolute-path test fixture normalized to a fictitious external game folder"
+    },
+    {
+      "path": "README.md",
+      "bytes": 9610,
+      "sha256": "af089abfa7a0f4be7a6f2738dc90ffeaa6c5d4c10120bf534fd8839a6ee61c0c",
+      "origin": "public development documentation/configuration"
+    },
+    {
+      "path": "README.ru.md",
+      "bytes": 15566,
+      "sha256": "d0f1d05569f5c309fc13c0d297a6f4d0d4a92e6a0fbb998732c9f6f79fc7690f",
+      "origin": "public development documentation/configuration"
+    },
+    {
+      "path": "renderer/Cargo.lock",
+      "bytes": 81003,
+      "sha256": "1c045b911dd55db799229632bd08f1c02ee27f846dab7f282021bc8917cbb81b",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/Cargo.toml",
+      "bytes": 2358,
+      "sha256": "88b10a0c666e83ab642eb2c2502795264c7f05f79d95d8e7a17e7d7f448f2d2b",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/additional_surface.rs",
+      "bytes": 3478,
+      "sha256": "52e319b9dea9fbacf675016172a3654982f4114436748422635da40966bca7d6",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/apparatus_gpu.rs",
+      "bytes": 3034,
+      "sha256": "5da2f55f1810dbd2c044a9ba6d9b6daa763ac83bf204ae4939319b21a1eb09fa",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/arm_fixture.rs",
+      "bytes": 6489,
+      "sha256": "d6cee2b9544bdeb14e0de51f9d369395ea1f12edc2293768d51ec72439e4b22a",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/arrival_music.rs",
+      "bytes": 7962,
+      "sha256": "a053b2e88899eb4309e4559ce53d93d6271387963b1f1cf3af21db11c5599b14",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/bin/lre_crawler_gpu.rs",
+      "bytes": 544,
+      "sha256": "1d90b7283459a6a68c6feb26f10d6e3838dea63554ed2cc72e13fa250c9b995c",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/bin/lre_factory_gpu.rs",
+      "bytes": 1313,
+      "sha256": "85765d279768b3938882ba24d96192a85065f49d5d381116e3c242bc59843f6e",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/bin/lre_ship_client.rs",
+      "bytes": 859,
+      "sha256": "a4d5aabcb74c708cc73a68ec51dc1f4a68f3d01e315627c9f89167c8488e5c47",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/bin/lre_source_rig_gpu.rs",
+      "bytes": 512,
+      "sha256": "3edd3d4ed10e7e2c16129a8c5514381a88e1f54fff10a3d618becff030794028",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/camera.rs",
+      "bytes": 9336,
+      "sha256": "4d9960599be73b7dfe0f17d29f6a8d191373fb2942977324433037060f009ca4",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/campaign_cargo_qa.rs",
+      "bytes": 5235,
+      "sha256": "d96997280e6b14ffcb9de222fcf066b2bc9b8d097a2ce1370c0aa4eaeeec671e",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/client_graphics.rs",
+      "bytes": 37228,
+      "sha256": "93cb8982a00d49d6e68c598b25b948d4d0c99a58963e2824e30c700cf107c779",
+      "origin": "public-stage authored code/dependency metadata"
+    },
+    {
+      "path": "renderer/src/client_media.rs",
+      "bytes": 25665,
+      "sha256": "fe1a109ff4ffde1d765f4e212bfb1403b6b6278cc2a5153e624ad6a5613b6ff1",
+      "origin": "public-stage authored code/dependency metadata"
+    },
+    {
+      "path": "renderer/src/client_ui.rs",
+      "bytes": 19341,
+      "sha256": "95c916cf8d0eb864c566a2c0a4c3151f81a868c37b29b5b9dafdb2bbd704e98c",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/client_window.rs",
+      "bytes": 221902,
+      "sha256": "cb794946bd7dbe82e18dc62b7c85878c35ce738b304b7748a334e91d9c4624b7",
+      "origin": "public-stage authored code/dependency metadata"
+    },
+    {
+      "path": "renderer/src/color_audit.rs",
+      "bytes": 5724,
+      "sha256": "c641955b71efb4d15875137d878f6b8b03eca89764d4400ee8acf6f8de595a8e",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/company_desk_gpu.rs",
+      "bytes": 6464,
+      "sha256": "20973500db3c4ec7d0e1ddfd20f00618c128980b11cfcbaa99eb6b67432cdea9",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/contact_audio.rs",
+      "bytes": 15244,
+      "sha256": "80b027eed3e7ec29922d8780b2273080569f6839f879a95e8c2d94639f08962b",
+      "origin": "public-stage authored code/dependency metadata"
+    },
+    {
+      "path": "renderer/src/crawler_authority_graph.rs",
+      "bytes": 4845,
+      "sha256": "e7299d5b96241ee7c145bb30b9a6df5c220b9621a209d19f18d820d5f49ad66a",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/crawler_gpu.rs",
+      "bytes": 15387,
+      "sha256": "311fb8a9ef4c5467bf51eec68478214d04c6373eaa88c5a9347199888499de44",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/crawler_skin_gpu.rs",
+      "bytes": 4210,
+      "sha256": "2de409d6a353263970643f64cddcba6190d9b755478770d6a34b5904286361e0",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/crawler_two_bone.rs",
+      "bytes": 4935,
+      "sha256": "119df1ec841451bb91e523b2a02e815839dac49de74d708374645382edf0dd90",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/crew_curve.rs",
+      "bytes": 4980,
+      "sha256": "39dca3eae152bfa6aa7c0426050097240fb15c7e9b7d5e1feeb727be4c7868ac",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/crew_ship_audio.rs",
+      "bytes": 7798,
+      "sha256": "c3526cf54eca7f7cfe1a7f5d8179a06acc8a2acc92fcfc3178e127db4b278a5d",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/departure_view.rs",
+      "bytes": 4811,
+      "sha256": "266260f8974733cfc651c1f376ffd8ddb5780678b15601cca43bee056a31e275",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/enemy_damped_transform.rs",
+      "bytes": 4789,
+      "sha256": "590f721d1f31e077d100dd1aaa20f5b88467d371b7093b0f8665e6b69f5a2a66",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/enemy_generic_rig.rs",
+      "bytes": 13689,
+      "sha256": "0bbfc3defe831e98eac2d21ff984b4640a9c50cc21dbbbd3dbcfc87ccb122f7d",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/exterior_camera_mask.rs",
+      "bytes": 5411,
+      "sha256": "48caad7da6346222e17059394248822d541caee839fa26b2e35e58b9f317bc14",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/factory_client.rs",
+      "bytes": 13047,
+      "sha256": "c5450f4e665e90d757092d2e40269a0da949ac1a05f0f40d6f38655935951e51",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/factory_cull.rs",
+      "bytes": 3331,
+      "sha256": "23c6a79533aa9f3d23085fc28c7b1af7109274831941a6c76df67772be1c8d2f",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/factory_door_clone_qa.rs",
+      "bytes": 3807,
+      "sha256": "1682730c899913f7f6ab3e56434254c7c8b3d42c987e4f86a7bc140a38cf5c9d",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/factory_gpu.rs",
+      "bytes": 15196,
+      "sha256": "cbfda8acd82c72d578834b7d5a8a6e5b5afc2017f700b76973102cd36533156a",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/factory_lamp_probe.rs",
+      "bytes": 4030,
+      "sha256": "cbe88eff59232817a61095c8b3d52d52e46890ab50937a03391caf9725e09fae",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/factory_prop_activity_qa.rs",
+      "bytes": 1331,
+      "sha256": "2868401db117df915474a67cd98a80d0e6ecc2852ba70f666b9d9d1e6df99828",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/factory_shadow.rs",
+      "bytes": 10545,
+      "sha256": "8a7148dec23bd547fdeccf315e0653faf6bbcfed4daaeb9dfca73b0d2a6ed5f3",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/factory_start_lamp.rs",
+      "bytes": 4339,
+      "sha256": "7b3efd18a2e41a75da28ad34d9c43d15c3209e957d7640740a4c514f51aadd07",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/factory_surface_qa.rs",
+      "bytes": 3533,
+      "sha256": "5257046c3b8fd220372676ce9bd9852fc5fec39a164b8f21b2118caa70ef4c9c",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/gordion_bell_audio.rs",
+      "bytes": 5103,
+      "sha256": "747664da933c3f3dc22511f48ec82b7fb967445df2cdfedb78657a9dd3e33646",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/hud_gpu.rs",
+      "bytes": 25125,
+      "sha256": "e4f9af6ee83580260c6797fb65c15e94020b4ad77218ab8639125c717308784b",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/inventory_hud.rs",
+      "bytes": 9578,
+      "sha256": "70312a971221529803a921bf6ac9cb1a54afc8d54b0aeadaf9494d7644748771",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/jeb_visual.rs",
+      "bytes": 4528,
+      "sha256": "4a624725cf24a78b7b547aad776b352c0bf874a81a002203efd15c094bf3a61f",
+      "origin": "public-stage authored code/dependency metadata"
+    },
+    {
+      "path": "renderer/src/jump_lamp_audio.rs",
+      "bytes": 6844,
+      "sha256": "b3fc0bf4ade16e49c5600236446fd72696fb715b792808f87a424a098b27e8bb",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/ladder_contact_audio.rs",
+      "bytes": 6939,
+      "sha256": "0bbd7e51a9cec7ea694bb3dfa4ba974ecabb047eb173df6d75e7b1faec293d8b",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/lib.rs",
+      "bytes": 30546,
+      "sha256": "953834d4d7c3980b79bb8486e948ed49a78a26402a02727b8a6c3553f935bfa4",
+      "origin": "public-stage authored code/dependency metadata"
+    },
+    {
+      "path": "renderer/src/main.rs",
+      "bytes": 48,
+      "sha256": "67e3d82c7fd7d855e1c7015f0d6b3371b8c10dd524163111f6883b9fc6326e3d",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/march_solar_branch.wgsl",
+      "bytes": 1143,
+      "sha256": "89fe4b7e26d2f8a78c291580980110b8bdaba77debdf6419fa12c8cc9877c294",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/march_splat.wgsl",
+      "bytes": 4623,
+      "sha256": "d740bb85d3a422b79df014baf5c538b4ea361bdab29a91f70415a594313f1801",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/march_surface.rs",
+      "bytes": 10814,
+      "sha256": "f9d79df9766ea95ed470715c7fbdd2138a8c2e36a20338de08cf71be56475456",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/march_water.rs",
+      "bytes": 4282,
+      "sha256": "604c5a644963803c74bffe71c3d6c2519e787e3086acfb79f13880e2eb0af408",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/material.rs",
+      "bytes": 4604,
+      "sha256": "1faa3ab5dcd32d61cc66393ef10dcc0ff0fad6fe9497537f36f0aa188be0da1a",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/media_device.rs",
+      "bytes": 3209,
+      "sha256": "56dd5c8ae59c4c7e7f4e8b6d807a3b34c72fe5162ec329c5552d1f6c44bd4d29",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/menu_music.rs",
+      "bytes": 5018,
+      "sha256": "7a187d91546cb80d5bdc7ffa33194ddfcb6e05f81a699594dc3ddbf8d6470b39",
+      "origin": "public-stage authored code/dependency metadata"
+    },
+    {
+      "path": "renderer/src/moon_intro.rs",
+      "bytes": 28084,
+      "sha256": "88beeadaa3ab564cc53e708dacc6735636f4f2c072ad4437243af0c16fec5a3b",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/moon_intro.wgsl",
+      "bytes": 1209,
+      "sha256": "b52cb8c60342dff03d82eee581e1bbe6fe90b9a2ee862f739abd77a09c306cc0",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/native_brand.rs",
+      "bytes": 2707,
+      "sha256": "1172bc25dd3dc53678c9a084631bf6681094309a6c0604b043d880c4f687f2de",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/native_clear.rs",
+      "bytes": 8934,
+      "sha256": "18d01b5041d8ad1969f6d019fdd4cd53b98c324bfe46e186d472ec12e4ad42b3",
+      "origin": "public-stage authored code/dependency metadata"
+    },
+    {
+      "path": "renderer/src/native_clear.wgsl",
+      "bytes": 2458,
+      "sha256": "aae89f142a1ad35285272fa95a6271b856db3eb9ef447dcac05fc62055d0ebef",
+      "origin": "public-stage authored code/dependency metadata"
+    },
+    {
+      "path": "renderer/src/native_cpu_profile.rs",
+      "bytes": 9122,
+      "sha256": "082433ab0a18615c2d6ec0692406ed166544a07bc1c14065c027850af468be76",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/native_crew.rs",
+      "bytes": 19831,
+      "sha256": "3ba55c59ccb71bba8536b9d3698ba1c8f359adebd68126f33a199cddf860d37f",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/native_factory_loot_walk_qa.rs",
+      "bytes": 9011,
+      "sha256": "5bb00296a488c42917d3a7855754ab5feb58ca69c03acb9004897e8a09794689",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/native_front_qa.rs",
+      "bytes": 32529,
+      "sha256": "215f106f6108449572077fd7962db97851ce17a7543bce081422c7e75806136f",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/native_front.rs",
+      "bytes": 12022,
+      "sha256": "274b3e20f3147c905fcf0dd015b0dfc41c16f2d5f0cf0baf5f9792c049af1214",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/native_hud_stamina_qa.rs",
+      "bytes": 5659,
+      "sha256": "4fbc219ff1af67adc2ef0d64aba8237904c438d8074bba8b6703beaa19b9c3cd",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/native_item_qa.rs",
+      "bytes": 5383,
+      "sha256": "eb0d276c524101c95cdf5a0bc285d944ad7dd1945edc08fc138a14b8dc670660",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/native_march_qa.rs",
+      "bytes": 6757,
+      "sha256": "40d2530b3644fc5b645f7a73822dbe898fe3cc3cfd4a7c09b622c5e5d403ff72",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/native_march_shore_qa.rs",
+      "bytes": 3396,
+      "sha256": "01067296ed54c3481def8346775a5353ed4b1a36a37200dad285042c8bbb94b5",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/native_menu_ui.rs",
+      "bytes": 6664,
+      "sha256": "d98fa9031526ec7a240236122fac8c65c62c0cf071225e1516dde6f063d1747b",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/native_scanner_qa.rs",
+      "bytes": 6771,
+      "sha256": "0dedb5732d2f2c47b4fbe5c49cb357c900ea13983c84d14ad054ce928a9b3d47",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/native_settings_ui.rs",
+      "bytes": 32938,
+      "sha256": "627edebfe545e5993227a6686793142d06630f1929e1866c5fe3a3290c76ab64",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/native_stance_qa.rs",
+      "bytes": 3399,
+      "sha256": "39751619cac2991dfb0727e77f6b2e3b79e7ca2009e307d81254b99265d69672",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/native_tone.wgsl",
+      "bytes": 315,
+      "sha256": "8be0739b98047bbb218a6e0a4ab5deee6736231d8c82dfe8658400003a0255de",
+      "origin": "public-stage authored code/dependency metadata"
+    },
+    {
+      "path": "renderer/src/native_weather_qa.rs",
+      "bytes": 6593,
+      "sha256": "ab12199400517cd23c87a196e8fe014bb0452221fb2d3abc279b70ca275e67ba",
+      "origin": "public-stage authored code/dependency metadata"
+    },
+    {
+      "path": "renderer/src/obj.rs",
+      "bytes": 6928,
+      "sha256": "91a3ac29b8e6b7307d75c7739beaa6cdeea8261271b3a59f63bde218d3123ae8",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/player_screen.rs",
+      "bytes": 9264,
+      "sha256": "aa71cac975b9bdb979c72eb107f61eec79f7486648f5b7de5faa6cf280e19e3d",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/posed_arms.rs",
+      "bytes": 34573,
+      "sha256": "41cc6441c8cbff113680e4e35b6ddded0b06685ad012c3d06b51ed5f47089397",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/recovery_gpu_anim.rs",
+      "bytes": 36179,
+      "sha256": "bd0223f1dbe04306c7e340e5ee05cf9b6f6c2ad9ef674233f7ccb7e9ed52e909",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/recovery_gpu_draw.rs",
+      "bytes": 43050,
+      "sha256": "34a157d0112fb3bca9d86ddc3517ef7726b1907973e1d65daa7f6a5ef9d0f3b9",
+      "origin": "public-stage authored code/dependency metadata"
+    },
+    {
+      "path": "renderer/src/recovery_gpu_qa_extra.rs",
+      "bytes": 10067,
+      "sha256": "d69737a25614968e4df9ff63c059acd0e497202cc3be229c67229f6f665cc5c1",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/recovery_gpu_qa.rs",
+      "bytes": 23196,
+      "sha256": "f3cb942d5ae65703fc435ed48fdb37986a6d365c3c22670a552f032cac2a1ceb",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/remote_body_gpu.rs",
+      "bytes": 14561,
+      "sha256": "b3ff8e0e46a3a27d966aa9a36d78448f42a68f4b72739439900f83b18899f827",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/remote_body.wgsl",
+      "bytes": 3428,
+      "sha256": "487813dc4e96238f845b7051fa9f37b25231b1bd59bdd58f78377b90d11bf4b2",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/rock_source_surface.rs",
+      "bytes": 3597,
+      "sha256": "defd4adcd3a6f7117a80222859d29b78cf3bb32fa46e1aad981898936e6a33f6",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/rock_surface_fragment.wgsl",
+      "bytes": 786,
+      "sha256": "b3ac94f0238d79728e937aa4a1beb7f299d865f65841e67983cee96c7b574605",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/roof_lights.wgsl",
+      "bytes": 1274,
+      "sha256": "a71ca3e381d0269dbd644ba8d7740c8a683191dadd5242371f9a4270e6ca071d",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/scan_art.rs",
+      "bytes": 8715,
+      "sha256": "d1ba1186e3a76f0186c31a25d405a2886c0627e301615bf98875262465105489",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/scanner.rs",
+      "bytes": 12456,
+      "sha256": "cd7cef91779934fc85c6f128b391328593842eb59bca4e954049f243164fb45a",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/scene.rs",
+      "bytes": 20499,
+      "sha256": "e96a713060dd13acf523b0e07313e1fbb1590afff46afd864c104dd8d48e9dc1",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/shader.wgsl",
+      "bytes": 1441,
+      "sha256": "ef06e37654462ed3afb28fa949ecc24d46dd23992a72c9af79e890af0eea79eb",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/ship_crt.rs",
+      "bytes": 19824,
+      "sha256": "771b5905aa47fa39daf8a0ee762d3dbe38aec59444ebcad9149c8a391074dd74",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/ship_orbit_display.rs",
+      "bytes": 8965,
+      "sha256": "3217babfbb66c83c8ea63f8a41d61d832bfc0fe17920aed41e17ea73d32302cf",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/smart_terminal_qa.rs",
+      "bytes": 15406,
+      "sha256": "3444c97c413c57c6a147719a73e814c3b9bfda0802e2bd5137812408aace6c19",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/smart_terminal.rs",
+      "bytes": 35079,
+      "sha256": "e6ea33deaa934d6cef8b436029a5815d527f50d539fe4a5bf7775b3207e5e02a",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/source_lights.rs",
+      "bytes": 10905,
+      "sha256": "37265d0857c5ebc7193af37c3a8f4097c2b14b4f8a32601df578df72911bf67b",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/source_lights.wgsl",
+      "bytes": 3437,
+      "sha256": "b62ec4d9ef1d6e5f8708208aa4cf9a0411284fb6788ae25234e009cee88f8650",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/source_sky.rs",
+      "bytes": 16788,
+      "sha256": "f165e97b12e7142b4deac72484bce2846f07fb96e281438ac7fe0a9c822602d2",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/source_sky.wgsl",
+      "bytes": 1156,
+      "sha256": "ed78ffc30c7b50af6c8f3b07716ac5907e7ed4de35f4fe60612cae53530b1855",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/source_sun_clock.rs",
+      "bytes": 19873,
+      "sha256": "3a82caee67c83a0c594f3e80660415255c50d509c03274bfda07633f635323b2",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/sponge.rs",
+      "bytes": 8668,
+      "sha256": "a6135a9de6ee24d753573f845405b0d37c56675b7c6083a22d472b7d229dc8bf",
+      "origin": "public-stage authored code/dependency metadata"
+    },
+    {
+      "path": "renderer/src/spot_depth.wgsl",
+      "bytes": 792,
+      "sha256": "87accf779a56eee7fb82f67cab897aa13a4cabbd0b603872564bcd615dbee882",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/spot_reader.wgsl",
+      "bytes": 2682,
+      "sha256": "e8d9110cce6069da555feaa71495ea75eea5ea54f18daca2ab58e98bf6ca1697",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/spot_shadow.rs",
+      "bytes": 11545,
+      "sha256": "7db56771967055dc437fdbeda304817b3aee3aa4c8ed6f72640a8146a9728c29",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/supply_source_audio.rs",
+      "bytes": 6556,
+      "sha256": "879cbca1c0ee7ff580bf8585d3205d7352b2c19551629e89e0d84a461f4b55ea",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/terminal_index.rs",
+      "bytes": 8222,
+      "sha256": "e21e350add1bacc8fd1e70fe43175025a6ad2adcdb7ac5cf7b6b41b245d67341",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/terminal_monitor.rs",
+      "bytes": 8370,
+      "sha256": "38545044aa852e954cc9eba2e8c23cb85a21827403f7dc6822f16c3962053fce",
+      "origin": "public-stage authored code/dependency metadata"
+    },
+    {
+      "path": "renderer/src/terminal_overlay.rs",
+      "bytes": 18607,
+      "sha256": "6f450f2e42dcf740160ec385d0d206acf62f05d28cd16ea30173a9decaefdd2a",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/terminal_preview.rs",
+      "bytes": 9186,
+      "sha256": "a7f180815b6640cfea194d006872f4d48eb1891c99c09e4dc7356c7743d5cfa0",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/terminal_source_media.rs",
+      "bytes": 3142,
+      "sha256": "58a1be320a7c06b837ede63e07346fc548c6fc7002d9fbc23158882c165a023e",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/texture_decode.rs",
+      "bytes": 4102,
+      "sha256": "b1426f9098bf20f64078387dc579aaa069e85a9d1d8e2b665b82140f73357e01",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/texture_upload.rs",
+      "bytes": 7811,
+      "sha256": "6194682ac484ab129979b6e2d70ff700289d421014d1e88bff1d2d8e04be403c",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/torch.rs",
+      "bytes": 12190,
+      "sha256": "55fcfbbdda65280e48e26c14afb901291699d6aecac9de68cc93f4cea1733de7",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/torch.wgsl",
+      "bytes": 1513,
+      "sha256": "5eb7adb15bcaedf68ab31736a59ee236655e98ec7279ff933782da485ee517d7",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/user_media.rs",
+      "bytes": 9558,
+      "sha256": "c7a59b51a0c3ba8fc0a66f0791b5c15edbb428b6aaaa9207aae57bd68d614dfc",
+      "origin": "public-stage authored code/dependency metadata"
+    },
+    {
+      "path": "renderer/src/visor_surface.rs",
+      "bytes": 28185,
+      "sha256": "b9205062f5e1cd56b54dcf8f98f3b74d044ed54f5b6409fed82e04539003bff2",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/visor_surface.wgsl",
+      "bytes": 3400,
+      "sha256": "d681a8e8599ba4acb18709115f7c71fe437781a65ae9047e5f28aa1789bdc71b",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/voice_scene.rs",
+      "bytes": 4985,
+      "sha256": "e5fe6e321b0e29098a092866877b09f7bff22a2d27de2337a3a817fed4038908",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/weather_fx.rs",
+      "bytes": 14518,
+      "sha256": "1f366c01aa7556b1baa07af9af450c7e6ed0ff946417bb3bbb356b72749c8249",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/weather_fx.wgsl",
+      "bytes": 568,
+      "sha256": "8b29599c6e8386d94ffb28a79691eb0045cce61ea3f2b807fd930dcacfc72435",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/world_mips_gpu.rs",
+      "bytes": 5078,
+      "sha256": "fd7c0546eb4a2471a521b37c7ddd7dfda835053f04aacb67490c77d6b255aba2",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "renderer/src/world_mips.rs",
+      "bytes": 3624,
+      "sha256": "d7a9ec8879197ff9d4b7022a421f64a3dc6fee45c9dbb75ea6ebd56309495018",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "replication/Cargo.lock",
+      "bytes": 17961,
+      "sha256": "3fbcb4dacb835f46ddcf660f4e7f35e58af0f8f254ca0431d9a49dbd38ffe0b6",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "replication/Cargo.toml",
+      "bytes": 308,
+      "sha256": "d7b9109cacc002d58b0e162572e6991e39888c3ce39df3b79cb878dcded5e3d5",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "replication/remote-body-probe/Cargo.lock",
+      "bytes": 37858,
+      "sha256": "39dceb646b85d265de2db0366119e4e376929d11e6078986e1c02dc777c0d48d",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "replication/remote-body-probe/Cargo.toml",
+      "bytes": 389,
+      "sha256": "04b5dff1f93f08179ec8b6278048a12454cab98f57b8b08983054b1d747c56a8",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "replication/remote-body-probe/src/lib.rs",
+      "bytes": 18369,
+      "sha256": "bc1cb45b56dc3367831312078518fa338ae936f3d62b417c7b76476005e11d87",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "replication/remote-body-probe/src/main.rs",
+      "bytes": 6570,
+      "sha256": "837050cee3967eefdd1a03e6ebafa837fc193b2c0ed2156d728cf69fe19ba3b8",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "replication/src/bin/lre_lobby.rs",
+      "bytes": 3778,
+      "sha256": "fd158654b97f81859bb952b3aa70ff7e5276abb08f1353ea7311631315acbe36",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "replication/src/crew_client.rs",
+      "bytes": 10069,
+      "sha256": "ef97431923ad6de877f88a243832905fc5b310a520c62bc513853c33b2968311",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "replication/src/crew_motion.rs",
+      "bytes": 7921,
+      "sha256": "b7abc8a5db1d6a09bebec7dd668162d91e456475caed4b992d79484989d9eaff",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "replication/src/lib.rs",
+      "bytes": 8475,
+      "sha256": "91b60f8a648eb06a34fe1ddc697d969b08a17119395b462591addcecdcd6eddd",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "replication/src/lobby_directory.rs",
+      "bytes": 4420,
+      "sha256": "8460df3519aca05cc49498708b14152cc92c662848e347b5e13a75376d9bc756",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "replication/src/lobby_transport.rs",
+      "bytes": 9173,
+      "sha256": "5b03ae78d6ae90dc7002cf5fd8832908a1722d28b2a4d0b3de894d3d2ed77a8c",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "replication/src/lobby.rs",
+      "bytes": 12767,
+      "sha256": "97720690566783e2bb78259792af3555845133aae5a9a60003866f2f376c1c56",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "replication/tests/dispatch_bridge.rs",
+      "bytes": 3789,
+      "sha256": "8bbbe0e3276f948b43025fb48b3bee85c629a3950bda9b04c49d3e5df1687ee1",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "replication/tests/lobby_replies.rs",
+      "bytes": 5913,
+      "sha256": "c45489f1e1c75e82ca49eb7ee4836b30dfbfbda1caca09bc621e4320ccecd8f5",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "replication/tests/localhost.rs",
+      "bytes": 13198,
+      "sha256": "9600869ac7ad40d0cf5b142f38b7237e67b6f27c6a5f6054de92d7659696a87b",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "replication/tests/original.rs",
+      "bytes": 5617,
+      "sha256": "bf1ddd0705a64ca045ebc97010e338e43a03abeeac835818f3d599f1e2966a32",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "replication/tests/process_lobby.rs",
+      "bytes": 23877,
+      "sha256": "8e6deacb490e4b4f792254d010fc2be2426db9ec82eada13d0e91cd8722555f9",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "return-orbit-save/Cargo.lock",
+      "bytes": 3661,
+      "sha256": "4cb25c6283850148b3411e1b9c13b918001d48ecd512c109dacfc533623dd845",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "return-orbit-save/Cargo.toml",
+      "bytes": 273,
+      "sha256": "c5d521c427179b07448e0a6ab1d617a599340fda4ed4f5472c3e91f8bf86e8a0",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "return-orbit-save/src/lib.rs",
+      "bytes": 3737,
+      "sha256": "39c73a4f5a4365a1873848906da3c16e4fd369ea1134557ce324b9f62c7504d3",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "return-orbit-save/tests/closed_loop.rs",
+      "bytes": 5815,
+      "sha256": "ed88f936e5f5e8a59bdd51a439d2cdae474ed653ccc4a946b536bb4ef7b4e33c",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "runtime/Cargo.lock",
+      "bytes": 2678,
+      "sha256": "dba886c231e91aad14537e09f1e2c59d10d4eb3cccc4f7381f2f32334166b614",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "runtime/Cargo.toml",
+      "bytes": 194,
+      "sha256": "f2896fd8f335ef821b3219a73d38a495943a62d314dad74439594bf67358fe56",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "runtime/src/assets.rs",
+      "bytes": 6796,
+      "sha256": "4c1811b94fb7a788aea08c5769dff71d967c4d426cb6ed1cba8748cd86e24063",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "runtime/src/lib.rs",
+      "bytes": 633,
+      "sha256": "6a4aec9a9059a079793237f93ae6e0db3f25d6cc5bac15d190f1f0422e2e81b6",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "runtime/src/main.rs",
+      "bytes": 2328,
+      "sha256": "a48bdb44de37c36f1abe7929dd4ce1e7b3d477fef603c98d599cc9107f25cb9d",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "runtime/src/quota.rs",
+      "bytes": 10421,
+      "sha256": "b4778a8671f3c4ac40c1797372d93722d50ba53bae4217169e487f94fbab2d86",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "runtime/src/terminal.rs",
+      "bytes": 5714,
+      "sha256": "ac60d6fa4da2c88ed7aa60ecaf6808c2214ade7bb4c3de44d148ee9b562e1ca2",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "runtime/tests/differential.rs",
+      "bytes": 11376,
+      "sha256": "f5b5ee32e30c0e658a52925ccd0f2b3b2c7b2a9964b36bb55019bbae1e4c5a37",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "scrap-port/Cargo.lock",
+      "bytes": 2763,
+      "sha256": "6f9dad443214e6a609abe5b434f2ba5417a758e50754a1da7aa8c08262855ae3",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "scrap-port/Cargo.toml",
+      "bytes": 246,
+      "sha256": "d79d35a538bdb007e2903fc36f95c16575ef7556ee94f664d8e103ead916b759",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "scrap-port/src/captured_nav.rs",
+      "bytes": 3152,
+      "sha256": "a719997b51bbf924550db75648550e49c9374171b7509d79fad17caba00863af",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "scrap-port/src/company.rs",
+      "bytes": 5388,
+      "sha256": "ef6412da339b3219adc2295b2051ea8a2f63ec78acf291a3baee5cab6e20f68c",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "scrap-port/src/hoarding_bug.rs",
+      "bytes": 15792,
+      "sha256": "fd5a239f2f3fef212fbf10e6f16932c8a84348322d702e1472f9ceb393da8c01",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "scrap-port/src/lib.rs",
+      "bytes": 20640,
+      "sha256": "609e86cfdb79d699d845942d3fdf759b36ca6c20c64f39d6aa5a6d9d4ec851a8",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "scrap-port/src/native_order.rs",
+      "bytes": 825,
+      "sha256": "52afc36b382f471b8d363f4fb8222fb488319a6ad1e68a362c5207ebaa982fa4",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "scrap-port/src/stock_catalog.rs",
+      "bytes": 8112,
+      "sha256": "c3609e63f5a40b954306533e0eff7b4dabe4af34ac7a10f1fab8f2de6a3bc13d",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "scrap-port/tests/captured_nav.rs",
+      "bytes": 2829,
+      "sha256": "86f16dff595a700f5345cae441efc151506a418f2081ccb8da84acbc366333fd",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "scrap-port/tests/drop_identity.rs",
+      "bytes": 2327,
+      "sha256": "9b0c26eb9d19c9e3f9bbb9fbc954e0e0247643cbe323286f80062552af54da41",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "scrap-port/tests/hoarding_bug.rs",
+      "bytes": 8677,
+      "sha256": "9bba8d250026927938aa679b9d3ce454a93adb5fa35b0ef39f98020d6ff21144",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "scrap-port/tests/original_company.rs",
+      "bytes": 3159,
+      "sha256": "f8859d303c900c48e5bb8cb49055ae6a2c85653fab395573f6c481dce3336bd1",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "scrap-port/tests/original_scrap.rs",
+      "bytes": 7880,
+      "sha256": "344c4a41ce22fc539c2296239d4c5c40e73cbab7ddc28009e16642df5b80e063",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "scripts/check-source-snapshot.ps1",
+      "bytes": 658,
+      "sha256": "d3e7c9d3dd737c3444388cef8b7b8f3437c2e1ab91c4403934717b9ab5c8084f",
+      "origin": "new public review documentation"
+    },
+    {
+      "path": "ship-walk/Cargo.lock",
+      "bytes": 18030,
+      "sha256": "ec532e95fd7ba1182cad7133ac86baf02c044d3f86a715368c4a8677c3c62439",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "ship-walk/Cargo.toml",
+      "bytes": 1139,
+      "sha256": "b31f9aaa3600de37e2c484805909d0a3c5d3c2283361cc49a7d60d4c809a1773",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "ship-walk/src/apparatus_bindings.rs",
+      "bytes": 6193,
+      "sha256": "1e000ddb2284ff2dc031d3ef67181c857e80b63bb0f7909d69280298920992a4",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "ship-walk/src/apparatus_live.rs",
+      "bytes": 13088,
+      "sha256": "d7debfa45afe47607cf364b04751548918fbe3f65c3e62cb9ceeb63768e8ba46",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "ship-walk/src/apparatus_probe.rs",
+      "bytes": 2682,
+      "sha256": "7f3586f0aec1a241d546ab060bf11c4cea3ba20745b7b7ac5267624b3d7759ba",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "ship-walk/src/apparatus_test.rs",
+      "bytes": 3624,
+      "sha256": "b1e5937f2f78bc3c873bec48ddfe1391675794fbc4ee20e728cc05148dd36a03",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "ship-walk/src/campaign_cargo.rs",
+      "bytes": 5712,
+      "sha256": "a9ec4a092ee0059ea0ec30ef2fdf68edfd580d44afe5ca5b3ef8a06346f0848d",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "ship-walk/src/company_live.rs",
+      "bytes": 10145,
+      "sha256": "e45c075fcf385695e9b71ea3403a6b1ca2abe96d32896d729bc7066f4926f6c9",
+      "origin": "public-stage authored code/dependency metadata"
+    },
+    {
+      "path": "ship-walk/src/company_player.rs",
+      "bytes": 3993,
+      "sha256": "9cbcad53920a47e1ff534afe910c61681dd9d47841a940ddbf9c3a2b116fb7c8",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "ship-walk/src/company_transfer.rs",
+      "bytes": 2386,
+      "sha256": "0faaaab6524f1f7ffdbc27a0a7f1f250ecf9723d1d1121be2d545c0bc3b191cc",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "ship-walk/src/door_live.rs",
+      "bytes": 22404,
+      "sha256": "0f8e6381f06166a3b8b8d91c973c3276626d9f3f47953172da3893b1dcc71f5e",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "ship-walk/src/factory_floor.rs",
+      "bytes": 6338,
+      "sha256": "e793b59000cd766d5f42b2024eada1d22f766590bed664ebd37e074851a8b7cc",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "ship-walk/src/factory_lamp_live.rs",
+      "bytes": 2564,
+      "sha256": "86fb615e860276b69c31556060de721b30025c367225cbde556f0fa4dd87ea10",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "ship-walk/src/factory_return_walk_qa.rs",
+      "bytes": 5754,
+      "sha256": "4e4cc96d4ff9f567c29d792e9528ed3671a6f14659a384a44b062bed44db6db9",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "ship-walk/src/factory_walk_qa.rs",
+      "bytes": 7484,
+      "sha256": "963b41df989aef4c747a0432bb6f7cc341f95e865e9be0428c103bd2639f480a",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "ship-walk/src/factory_walk_steering.rs",
+      "bytes": 2741,
+      "sha256": "32937f37e8b1d86f03ff8d265fdb837c1a64dc2f6542240ffc328446cfb5dae5",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "ship-walk/src/flashlight_drop.rs",
+      "bytes": 4768,
+      "sha256": "eceff701482718a90ff6edb9578f4e5dcbfb0af5e5f35684045a97ab1450b40f",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "ship-walk/src/flashlight_inventory.rs",
+      "bytes": 14019,
+      "sha256": "92ae2ebe02a11dfb6a5ba844ae4d63ceed822d7ddf13b455795a1e46ae298326",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "ship-walk/src/flashlight_power.rs",
+      "bytes": 17962,
+      "sha256": "7b6e213fd6e2ba46a2331f70e3eff2da4a7fb6891933082330ca395e050e574c",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "ship-walk/src/jeb_ctrl.rs",
+      "bytes": 4717,
+      "sha256": "a23906028e42c5f000a772d746ac08b9e5405ae12c3f897df8593c49f02230a1",
+      "origin": "public-stage authored code/dependency metadata"
+    },
+    {
+      "path": "ship-walk/src/jeb_rig.rs",
+      "bytes": 4935,
+      "sha256": "73eee39260ba4e158786cc982372b1e26301f3b636ce6f1585bb0ec8dde8b4e7",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "ship-walk/src/ladder_live.rs",
+      "bytes": 17075,
+      "sha256": "5d01f18c152bacbcfaf437a9d26071c7b566f4d0c807cba714c4baa28ad0070a",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "ship-walk/src/lever_pose.rs",
+      "bytes": 4657,
+      "sha256": "6859b473c7f7cae627136de50b47e76bec3eb7d4326f3447bf9009497fdef376",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "ship-walk/src/lib.rs",
+      "bytes": 46410,
+      "sha256": "21827dc32d2fa3d9228fdf9479ddff3f6a58761434bb046baa8a328d63082564",
+      "origin": "public-stage authored code/dependency metadata"
+    },
+    {
+      "path": "ship-walk/src/live.rs",
+      "bytes": 91248,
+      "sha256": "b16b2d5930be9d184b7054c43088ed0922f78e7468fa9d75e61530e23445809c",
+      "origin": "public-stage authored code/dependency metadata"
+    },
+    {
+      "path": "ship-walk/src/local_health.rs",
+      "bytes": 3841,
+      "sha256": "37ecc3f69b9b0a951cbfd8c2587eac127a02a98445b316efaa856c8c578b0f4c",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "ship-walk/src/main.rs",
+      "bytes": 382,
+      "sha256": "582ed36cd72d162120ecbb15385440a6fa2ced5a2b8b5faf1dff52c414582609",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "ship-walk/src/mission_live.rs",
+      "bytes": 29098,
+      "sha256": "463d0e5a95dba23c6ef679ee26eab4723bb7c575a61cd269f3b3e4807fda4f8c",
+      "origin": "public-stage authored code/dependency metadata"
+    },
+    {
+      "path": "ship-walk/src/native_scrap_stock.rs",
+      "bytes": 37333,
+      "sha256": "118e2920b5ef49eb38669a8922f52d96ad954a10e4540fa2912747c9fdb775c5",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "ship-walk/src/paid_return_lane.rs",
+      "bytes": 9005,
+      "sha256": "3304dd16e4d9b9c73668a48d2c5c6a969215cd21bdba15432f6be0f72ec93f9c",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "ship-walk/src/prepared_input.rs",
+      "bytes": 8326,
+      "sha256": "7d989f912304817df39c9091f637fdadde9d8566258e37aee37031f1187c1fba",
+      "origin": "public-stage authored code/dependency metadata"
+    },
+    {
+      "path": "ship-walk/src/pro_flashlight.rs",
+      "bytes": 8649,
+      "sha256": "f6ab3b1c3e005628d21d2e2fda43890c717477eb39bbc05e96e51d7592b72b10",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "ship-walk/src/return_live.rs",
+      "bytes": 29981,
+      "sha256": "c08d05ebf16ef502c8f4ffd0e32784e527d0babb72a1f314b3270c9a800cec91",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "ship-walk/src/scanner_bindings.rs",
+      "bytes": 2906,
+      "sha256": "18290998afb57ea42e8f18f3f0ccb4f2f744d45b9af2df7b8b3acea32d53892b",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "ship-walk/src/smart.rs",
+      "bytes": 3215,
+      "sha256": "f118792eb592e84cb55cfe843c7f89e3e10d92cd9f1c91646f641cb14406f937",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "ship-walk/src/source.rs",
+      "bytes": 6651,
+      "sha256": "3724521d0c47d118fb2708775ef60f4e66851d13ffce9640c719bcb3b3e89d74",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "ship-walk/src/stance_live.rs",
+      "bytes": 2859,
+      "sha256": "7e6883fe9502b60bd5f6b4b818a4bdf8c0c00c0b0bc119942a1d2abc7c379342",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "ship-walk/src/stance_tests.rs",
+      "bytes": 2748,
+      "sha256": "e4b09b3e21afd1077fceb0c929e76d41555c56e1fa9a3342f3c7b5951b581631",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "ship-walk/src/supply_delivery.rs",
+      "bytes": 54723,
+      "sha256": "453643e481eb8adc9ca8bbdca276295c9f8884dc783da2b5929dfb081b5d1860",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "ship-walk/src/supply_live.rs",
+      "bytes": 9189,
+      "sha256": "a359a1374704c6e43ad0dce2b652f1d7b7b7f9271ff2a541be3e4a1bd47e981d",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "ship-walk/src/supply_shapes.rs",
+      "bytes": 20101,
+      "sha256": "182bd2c72cac67c8ece8ab52c07295513512a1431dc0001cdb960c8b77f188ce",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "ship-walk/src/vitals_world_qa.rs",
+      "bytes": 2362,
+      "sha256": "94da32fe5c4e133ed0671e401f7b0a3702dada3ba7d6b2f3a999d3041768d841",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "ship-walk/src/weather_actors.rs",
+      "bytes": 13527,
+      "sha256": "68e00b91c76fd0b614dcd0ef17d3b33622d4357087f7f3ed02f8f419f9ced9a1",
+      "origin": "public-stage authored code/dependency metadata"
+    },
+    {
+      "path": "ship-walk/src/weather_live.rs",
+      "bytes": 17747,
+      "sha256": "55b52a2dea791fd64d5b8055da42b1827604769b97d0aaf8965d8248b28d0207",
+      "origin": "public-stage authored code/dependency metadata"
+    },
+    {
+      "path": "ship-walk/src/weather_tests.rs",
+      "bytes": 6470,
+      "sha256": "2e7e14dbdf4d2c2326bb9af76b2054e2ee08fe1ec68793e9564dd49dfeeca97d",
+      "origin": "public-stage authored code/dependency metadata"
+    },
+    {
+      "path": "spawn/Cargo.lock",
+      "bytes": 162,
+      "sha256": "530a8a05314fbd3cf745773b4b9afe00d7b57a69d420de0db5fd0cb113162ab1",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "spawn/Cargo.toml",
+      "bytes": 102,
+      "sha256": "2b033e1f2286a5ce6f595c641b73a5fea1fc887243a0969e037bb8dbc51359f9",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "spawn/examples/asset_smoke.rs",
+      "bytes": 3594,
+      "sha256": "a37ede9c15a5dfce014b61aa2dd6d4b96edad2130ae4770018eef68605804f48",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "spawn/src/crawler_actor.rs",
+      "bytes": 8523,
+      "sha256": "6d255801625eed1cc458729af3df2ec62c15eb486e9d8777ca2693fed78a5c36",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "spawn/src/crawler_brain.rs",
+      "bytes": 10063,
+      "sha256": "330a5ff23cfd7b967cc5027123e08bb29917e289aced5e0213035f6ee47ebd0a",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "spawn/src/crawler_combat.rs",
+      "bytes": 4698,
+      "sha256": "c561a088df9d53248a65efcf19639d8c68f581ecbdef11990e44a22ba9ea12d2",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "spawn/src/lib.rs",
+      "bytes": 14017,
+      "sha256": "766af17c5c31f1ae4589f50e7dc178b8e550c8e1afb80a1d3107e2ca7bbedfdb",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "spawn/src/perception.rs",
+      "bytes": 5897,
+      "sha256": "34e254ffd1cc22b4689eff412be36f848c24940610c97168eee9761b369a88d9",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "spawn/src/prop_hierarchy.rs",
+      "bytes": 3727,
+      "sha256": "daa4daff6c1fd879d606676d50e85c2a5be6953a6e4c195eadac13593f499f2c",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "spawn/src/vent_runtime.rs",
+      "bytes": 10636,
+      "sha256": "9aa886a9a83f55193de4ba2e43b4a27d53815b615c2406e54cedb80a59de0dda",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "spawn/tests/differential.rs",
+      "bytes": 6998,
+      "sha256": "cf78163b8b15e39c52ef05b7bb1078af29d0bb52036d4809ac513ea9dcf5e331",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "terminal/Cargo.lock",
+      "bytes": 2679,
+      "sha256": "6046c6a95966b38da2705a3aeb5de6e480b0adebe3dafce5b105cbc898a4776e",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "terminal/Cargo.toml",
+      "bytes": 185,
+      "sha256": "729072d522e717c5bdd4f75cb1cae81741a7e645c7f4bd8396634379913c6758",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "terminal/examples/bench_display.rs",
+      "bytes": 3204,
+      "sha256": "3f81ad7931b4089dcdbd85addb3391bb5d77871e09bd1b18d3393a39414d60c1",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "terminal/src/display_cli.rs",
+      "bytes": 2370,
+      "sha256": "f775d3d34cafe1512a90ed6451e0526814800bce19bbea97e1a8dc6534eb0012",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "terminal/src/display.rs",
+      "bytes": 18101,
+      "sha256": "5c7fa5f122bc3418afbac855a4dbad1c1db16588fb2c96aada348af1fc42e596",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "terminal/src/edit.rs",
+      "bytes": 2835,
+      "sha256": "a69d325045aff33fb54f92ffea6a62653e3f64515ff7452ce34b5e6629b7a48d",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "terminal/src/lib.rs",
+      "bytes": 12893,
+      "sha256": "f865c52f77c799c273979729159748e2d3a150e7dc03e461f9cfe46436011370",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "terminal/src/localized.rs",
+      "bytes": 4602,
+      "sha256": "7174cce19b0357b7fbb0fdd8a368b3326eed6e1f9dd6f47d5a9e1d5abe3b1c74",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "terminal/src/main.rs",
+      "bytes": 1031,
+      "sha256": "cec4ad3aa81d508ad843a87c6eb79f074b802365231865a866c28557be95477c",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "terminal/tests/catalog.rs",
+      "bytes": 2297,
+      "sha256": "22352c0221a54de8a96f88635cfc4e49d901667dac5fd8653ef011cf05addf66",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "terminal/tests/display.rs",
+      "bytes": 2365,
+      "sha256": "08686434a6df4dde086d08e01b7b11f49459c1365edc40b3bc05d40f14d78da1",
+      "origin": "private-project authored source candidate"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "bytes": 545,
+      "sha256": "6f87cdaf200982b86b65bd07a9eb33fdcf8e3a7b217a6458f7aa5e6d0147a61b",
+      "origin": "new public review documentation"
+    }
+  ],
+  "publicSanitizations": [
+    {
+      "file": "progress-save/tests/orbit.rs",
+      "reason": "synthetic invalid slot path normalized; still an absolute path rejection fixture, no real install path retained"
+    }
+  ],
+  "review": {
+    "exactLicenseEvidence": "143/144 locked selected registry versions; nalgebra-macros 0.2.2 unresolved host/build-only",
+    "rawOriginalMediaIncluded": 0,
+    "neutralSyntheticJsonOnly": true,
+    "approvedRenderedDemonstrationMedia": [
+      {
+        "path": "docs/media/company-sale-hook.jpg",
+        "bytes": 84090,
+        "sha256": "a4a4a72dcab30988846c8027b37e2962d8f995c898427aed277eb3fd2de662b9",
+        "type": "rendered-gameplay-jpeg"
+      },
+      {
+        "path": "docs/media/delivered-flashlight.jpg",
+        "bytes": 102218,
+        "sha256": "d9c564d819e95e33ecdf8ceaf1a0a34014d6dfb6d85100ad351f61958c0ac96a",
+        "type": "rendered-gameplay-jpeg"
+      },
+      {
+        "path": "docs/media/Lethal-Rust-Public-Showcase.mp4",
+        "bytes": 52422711,
+        "sha256": "bd07ac7c4fb2eff54338c5e1878083c5053823233b0795cf90550d2462b8f220",
+        "type": "rendered-gameplay-mp4-original-score-and-procedural-ui-audio"
+      },
+      {
+        "path": "docs/media/physical-terminal.jpg",
+        "bytes": 74504,
+        "sha256": "cbac9eee82fec893b78fea6e2382e445968b67011d0fe68bd582d3984b57a42f",
+        "type": "rendered-gameplay-jpeg"
+      },
+      {
+        "path": "docs/media/settings-ru.jpg",
+        "bytes": 106977,
+        "sha256": "96c986935fff93744191026054cfc23ab2e136abe72d934b238b292d64b45b24",
+        "type": "rendered-gameplay-jpeg"
+      },
+      {
+        "path": "docs/media/ship-interior.jpg",
+        "bytes": 71208,
+        "sha256": "248246561b88dc7481693d7066934c9569d424b04f3dbe1b0323ed0cf430fc4d",
+        "type": "rendered-gameplay-jpeg"
+      }
+    ],
+    "manifestSelfExcluded": true
+  }
+}

@@ -1,0 +1,12 @@
+[package]
+name = "lre-original-physics"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+rapier3d = { version = "=0.22.0", features = ["enhanced-determinism"] }
+serde = { version = "=1.0.230", features = ["derive"] }
+serde_json = "=1.0.157"
+
+[workspace]

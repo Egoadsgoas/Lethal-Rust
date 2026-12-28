@@ -1,0 +1,12 @@
+[package]
+name = "lre-original-integration"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+lre-original-runtime = { path = "../runtime" }
+lre-original-terminal = { path = "../terminal" }
+serde_json = "1"
+
+[workspace]

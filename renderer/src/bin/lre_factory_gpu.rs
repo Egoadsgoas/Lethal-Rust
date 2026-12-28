@@ -1,0 +1,7 @@
+//! Explicit local QA only. No UI, network or audio. Do not copy private source files out.
+fn main(){ if let Err(e)=go(){eprintln!("{e}");std::process::exit(1)}}
+fn go()->Result<(),String>{use std::{env,fs,path::PathBuf};let a=env::args_os().skip(1).map(PathBuf::from).collect::<Vec<_>>();if a.len()!=3{return Err("usage: lre_factory_gpu local-port seed139-entry-json new-qa-directory".into())}
+ let dir=&a[2];if dir.exists(){return Err("diagnostic requires a fresh output directory".into())}fs::create_dir(dir).map_err(|e|e.to_string())?;let p=dir.join("factory-source-frame.png");
+ #[cfg(feature="live-client")]
+ if std::env::var_os("LRE_QA_FACTORY_NATIVE_SURFACE").as_deref()==Some(std::ffi::OsStr::new("1")){let r=lre_original_mesh::factory_gpu::surface_qa::run(&a[0],&a[1],&p)?;fs::write(dir.join("factory-gpu.json"),serde_json::to_vec_pretty(&r).map_err(|e|e.to_string())?).map_err(|e|e.to_string())?;println!("PASS native surface: {}",r["gpu"]);return Ok(())}
+ let r=lre_original_mesh::factory_gpu::inspect(&a[0],&a[1],&p)?;fs::write(dir.join("factory-gpu.json"),serde_json::to_vec_pretty(&r).map_err(|e|e.to_string())?).map_err(|e|e.to_string())?;println!("PASS {} rooms; {} triangles; {} covered pixels. Diagnostic only.",r["layout"]["rooms"],r["layout"]["triangles"],r["gpu"]["coverage_pixels"]);Ok(())}

@@ -1,0 +1,11 @@
+[package]
+name = "lre-original-company-sale"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[workspace]
+
+[dependencies]
+lre-original-scrap-port = { path = "../scrap-port" }
+serde_json = "=1.0.157"

@@ -1,0 +1,23 @@
+[package]
+name = "lre-original-gordion-return"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[workspace]
+[dependencies]
+lre-original-progress-save = { path = "../progress-save" }
+lre-original-return-orbit-save = { path = "../return-orbit-save" }
+lre-original-mission-session = { path = "../mission-session" }
+lre-original-runtime = { path = "../runtime" }
+lre-original-company-sale = { path = "../company-sale" }
+serde_json = "1.0"
+
+[dev-dependencies]
+lre-original-scrap-port = { path = "../scrap-port" }
+
+lre-original-physics = { path = "../physics" }
+lre-original-ladder-port = { path = "../ladder-port" }
+rapier3d = { version = "=0.22.0", features = ["enhanced-determinism"] }
+
+lre-original-mission-flow = { path = "../mission-flow" }

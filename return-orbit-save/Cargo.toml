@@ -1,0 +1,13 @@
+[package]
+name = "lre-original-return-orbit-save"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+lre-original-mission-session = { path = "../mission-session" }
+lre-original-progress-save = { path = "../progress-save" }
+serde_json = "1.0"
+
+[workspace]
+

@@ -1,0 +1,7 @@
+struct TorchPacket{posrange:vec4<f32>,right_tan:vec4<f32>,up_inner:vec4<f32>,dir_outer:vec4<f32>,rgb_cd:vec4<f32>,mode:vec4<f32>,glow_pos_range:vec4<f32>,glow_rgb_cd:vec4<f32>};
+@group(1) @binding(1)var<uniform> torch:TorchPacket;
+@group(1) @binding(2)var cookie:texture_2d<f32>;@group(1) @binding(3)var cs:sampler;
+fn earned_spot(pos:vec3<f32>,normal:vec3<f32>)->vec3<f32>{if torch.mode.x<=0.{return vec3<f32>(0.);}let ray=pos-torch.posrange.xyz;let r2=dot(ray,ray);let frac=r2/(torch.posrange.w*torch.posrange.w);let along=dot(ray,torch.dir_outer.xyz);if along<=0.||frac>=1.{return vec3<f32>(0.);}
+ let dir=normalize(ray);let lam=max(dot(-dir,normal),0.);let axis=clamp(dot(dir,torch.dir_outer.xyz)*torch.mode.z+torch.mode.w,0.,1.);let ang=axis*axis;let size=2.*along*torch.right_tan.w;let uv=vec2<f32>(.5+dot(ray,torch.right_tan.xyz)/size,.5-dot(ray,torch.up_inner.xyz)/size);if any(uv<vec2<f32>(0.))||any(uv>vec2<f32>(1.)){return vec3<f32>(0.);}let c=textureSampleLevel(cookie,cs,uv,0).rgb;let window=mix(1.,pow(1.-frac*frac,2.),torch.mode.y);return torch.rgb_cd.rgb*(torch.rgb_cd.w*lam*ang*window/max(r2,.01))*c;}
+
+fn earned_torch(pos:vec3<f32>,normal:vec3<f32>)->vec3<f32>{var rgb=earned_spot(pos,normal);if torch.mode.x>0. && torch.glow_pos_range.w>0.{let d=torch.glow_pos_range.xyz-pos;let r2=dot(d,d);let f=r2/(torch.glow_pos_range.w*torch.glow_pos_range.w);if f<1. && r2>0.00001{rgb+=torch.glow_rgb_cd.rgb*(torch.glow_rgb_cd.w*max(0.,dot(normalize(d),normal))*pow(1.-f*f,2.)/max(r2,.01));}}return rgb;}

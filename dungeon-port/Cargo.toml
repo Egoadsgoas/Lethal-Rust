@@ -1,0 +1,75 @@
+[package]
+name = "lre-original-dungeon"
+version = "0.1.0"
+edition = "2021"
+publish = false
+[workspace]
+[dependencies]
+serde = {version = "=1.0.230", features=["derive"]}
+serde_json = "=1.0.157"
+rapier3d = { version = "=0.22.0", features = ["enhanced-determinism"], optional = true }
+lre-original-physics = { path = "../physics", optional = true }
+lre-original-movement = { path = "../movement", optional = true }
+[features]
+entry-oracle = []
+first-placement = ["dep:rapier3d"]
+entrance-runtime = ["first-placement", "dep:lre-original-physics"]
+outdoor-approach = ["entrance-runtime", "dep:lre-original-movement"]
+
+[[test]]
+name = "entry"
+path = "tests/entry.rs"
+required-features = ["entry-oracle"]
+
+[[test]]
+name = "first_tile"
+path = "tests/first_tile.rs"
+required-features = ["first-placement"]
+
+[[example]]
+name = "first_placement"
+path = "examples/first_placement.rs"
+required-features = ["first-placement"]
+
+[[test]]
+name = "second_physical"
+path = "tests/second_physical.rs"
+required-features = ["first-placement"]
+[[test]]
+name = "entrance"
+path = "tests/entrance.rs"
+required-features = ["first-placement"]
+[[test]]
+name = "entrance_runtime"
+path = "tests/entrance_runtime.rs"
+required-features = ["entrance-runtime"]
+[[test]]
+name = "ingress_packet"
+path = "tests/ingress_packet.rs"
+required-features = ["entrance-runtime"]
+
+[[example]]
+name = "ingress_packet"
+path = "examples/ingress_packet.rs"
+required-features = ["entrance-runtime"]
+[[example]]
+name = "outdoor_approach"
+path = "examples/outdoor_approach.rs"
+required-features = ["outdoor-approach"]
+[[test]]
+name = "proxy_prefix"
+path = "tests/proxy_prefix.rs"
+required-features = ["entry-oracle"]
+[[test]]
+name = "third_physical"
+path = "tests/third_physical.rs"
+required-features = ["first-placement"]
+[[test]]
+name = "rewind"
+path = "tests/rewind.rs"
+required-features = ["entry-oracle"]
+
+[[test]]
+name = "branches"
+path = "tests/branches.rs"
+required-features = ["entry-oracle"]

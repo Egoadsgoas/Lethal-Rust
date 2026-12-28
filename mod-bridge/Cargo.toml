@@ -1,0 +1,22 @@
+[package]
+name = "lre-original-mod-bridge"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[features]
+hosted-check = ["live-observation"]
+terminal-host = []
+live-observation = ["dep:lre-original-ship-walk"]
+
+[dependencies]
+lre-original-integration = { path = "../integration" }
+serde_json = "1"
+lre-original-ship-walk = { path = "../ship-walk", optional = true }
+
+[[bin]]
+name = "lre-original-mod-bridge-check"
+path = "src/main.rs"
+required-features = ["hosted-check"]
+
+[workspace]

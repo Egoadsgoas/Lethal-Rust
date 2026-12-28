@@ -1,0 +1,12 @@
+Lethal Rust - source-only review snapshot
+
+Development was AI-assisted. The MIT grant applies only to independently
+authored code and documentation for which the contributors have licensing
+rights, not the original game or third-party assets, trademarks, audio/music,
+models, animation, Unity scenes, binaries, derived shader translations, or
+third-party dependencies. No claim is made of endorsement by the original
+game's publisher or of having obtained rights to its copyrighted material.
+Existing third-party attributions and copyright notices in included source
+are retained. Source loaders may reference files that are intentionally absent.
+No extracted assets or bundled third-party runtime are distributed here.
+Ownership/provenance and upstream obligations must be reviewed before publishing.

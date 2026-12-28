@@ -1,0 +1,11 @@
+[package]
+name = "lre-original-scrap-port"
+version = "0.1.0"
+edition = "2021"
+publish = false
+[workspace]
+[dependencies]
+lre-original-spawn = { path = "../spawn" }
+serde = { version = "=1.0.230", features = ["derive"] }
+serde_json = "=1.0.157"
+

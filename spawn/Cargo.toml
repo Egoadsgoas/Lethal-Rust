@@ -1,0 +1,7 @@
+[package]
+name = "lre-original-spawn"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[workspace]

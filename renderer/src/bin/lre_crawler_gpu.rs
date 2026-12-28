@@ -1,0 +1,2 @@
+//! Explicit isolated Crawler GPU study. No registration in lre_ship_client and no game files modified.
+fn main(){let a=std::env::args_os().skip(1).map(std::path::PathBuf::from).collect::<Vec<_>>();if a.len()!=2{eprintln!("usage: lre_crawler_gpu <original-port root> <new QA output folder>");std::process::exit(2)}match lre_original_mesh::crawler_gpu::inspect(&a[0],&a[1]){Ok(r)=>println!("PASS; controller {}, {} source pose samples on {}",r["controller"],r["gpu_pose_samples"],r["adapter"]),Err(e)=>{eprintln!("{e}");std::process::exit(1)}}}

@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RuntimeFrameworkVersion>10.0.16</RuntimeFrameworkVersion>
+    <RollForward>Disable</RollForward>
+    <RuntimeIdentifier></RuntimeIdentifier>
+    <AssemblyName>Lre.Original.TrustedFixture</AssemblyName>
+    <GenerateRuntimeConfigurationFiles>true</GenerateRuntimeConfigurationFiles>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <PlatformTarget>x64</PlatformTarget>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Deterministic>true</Deterministic>
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+    <PathMap>$(MSBuildProjectDirectory)=/lre/managed</PathMap>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+  <!-- Keep the legacy Release assembly and its original source set intact. -->
+  <PropertyGroup Condition="'$(Configuration)' == 'Terminal'">
+    <AssemblyName>Lre.Original.Terminal</AssemblyName>
+    <Optimize>true</Optimize>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(Configuration)' == 'Terminal'">
+    <Compile Include="Terminal.cs" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(Configuration)' != 'Terminal'">
+    <Compile Remove="Terminal.cs" />
+  </ItemGroup>
+</Project>

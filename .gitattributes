@@ -1,0 +1,4 @@
+# Preserve exact audited source, dependency notice and media bytes.
+* -text
+*.jpg binary
+*.mp4 binary

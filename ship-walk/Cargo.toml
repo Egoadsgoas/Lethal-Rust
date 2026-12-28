@@ -1,0 +1,30 @@
+[package]
+name = "lre-original-ship-walk"
+version = "0.1.0"
+edition = "2021"
+publish = false
+[workspace]
+
+[features]
+live-return = []
+factory-postgen = []
+postgen-qa = ["factory-postgen"]
+native-loot-fit-qa = ["factory-postgen","lre-factory-scrap-handoff/native-nav-approx"]
+
+[dependencies]
+rapier3d={version="=0.22.0",features=["enhanced-determinism"]}
+lre-original-player-animator = { path = "../player-animator" }
+lre-original-dungeon = { path = "../dungeon-port", features = ["entrance-runtime"] }
+lre-original-physics = { path = "../physics" }
+lre-original-gordion-return = { path = "../gordion-return" }
+lre-original-company-sale = { path = "../company-sale" }
+lre-original-ladder-port = { path = "../ladder-port" }
+lre-original-interactions = { path = "../interactions" }
+lre-original-movement = { path = "../movement" }
+lre-original-integration = { path = "../integration" }
+lre-original-terminal = { path = "../terminal" }
+lre-original-mission-session = { path = "../mission-session" }
+lre-original-scrap-port = { path = "../scrap-port" }
+lre-factory-scrap-handoff = { path = "../factory-scrap-handoff" }
+serde_json = "=1.0.157"
+
