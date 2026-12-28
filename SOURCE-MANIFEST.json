@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "scope": "Publication staging development preview: reviewed clean source code plus exactly seven explicitly reviewed rendered gameplay demonstration media. Native Windows x64 release compilation and scoped local startup passed; no game executable/raw resource distribution or full game parity claim. Lists every included file except this manifest; no Git history transferred.",
+  "scope": "Publication staging development preview: reviewed clean source code plus exactly sixteen explicitly reviewed rendered gameplay demonstration media. Native Windows x64 release compilation and scoped local startup passed; no game executable/raw resource distribution or full game parity claim. Lists every included file except this manifest; no Git history transferred.",
   "files": [
     {
       "path": ".gitattributes",
-      "bytes": 102,
-      "sha256": "6c3ac855c9730b0ccee0bf67c22e68374c0d1d5c9083bd853cb82cc429673cef",
+      "bytes": 115,
+      "sha256": "56dc314e3971e8fc349ad61be3cd58be176077b9efef18119237e690479fbd51",
       "origin": "public development documentation/configuration"
     },
     {
       "path": ".gitignore",
-      "bytes": 1114,
-      "sha256": "ac5c05516a26157a4f2232580103e231f037f4fadf773e83918a159a66ef46b6",
+      "bytes": 1433,
+      "sha256": "150e194eeb36c1ae26201cd146b646690e05aa91590d65cf350cfcc1162d03c8",
       "origin": "public development documentation/configuration"
     },
     {
@@ -310,8 +310,8 @@
     },
     {
       "path": "docs/media/SHOWCASE.md",
-      "bytes": 3455,
-      "sha256": "a122bf550248a3ede7838e533a554183fb29904ac66ee548fa0e43e3048c2c26",
+      "bytes": 4449,
+      "sha256": "0438dfbad4294ebd9c2c4159073adba6c196f0bedc487b467a262c3b6ccf3ff9",
       "origin": "public development documentation/configuration"
     },
     {
@@ -3478,14 +3478,14 @@
     },
     {
       "path": "README.md",
-      "bytes": 10153,
-      "sha256": "866f7b38ef36ff86c66202ce988cd67c3c4841213ade9647f26c6b2294baf45d",
+      "bytes": 11466,
+      "sha256": "c289f57ac0964a666f6e155f2eb41bc3d5b86bdd0fff5377633a0509c63f3cca",
       "origin": "public development documentation/configuration"
     },
     {
       "path": "README.ru.md",
-      "bytes": 16223,
-      "sha256": "f87870c48e856208b43e4ddf7ba06ac0a6e4c0ed1c7af7c778142a0bdd3cc50c",
+      "bytes": 17885,
+      "sha256": "928eab17a1784f281973670d8bedb89647661fd14beaacbacf9843f4b794baa7",
       "origin": "public development documentation/configuration"
     },
     {
@@ -4879,6 +4879,60 @@
       "bytes": 545,
       "sha256": "6f87cdaf200982b86b65bd07a9eb33fdcf8e3a7b217a6458f7aa5e6d0147a61b",
       "origin": "new public review documentation"
+    },
+    {
+      "path": "docs/media/menu-settings.gif",
+      "bytes": 165342,
+      "sha256": "378139c1c9ecc69d041b4c50a7945f3dbff5393423b414f7b6217212f52bbc72",
+      "origin": "Review-approved animated loop from published native gameplay demonstration; no audio or original raw asset."
+    },
+    {
+      "path": "docs/media/ship-interior-motion.gif",
+      "bytes": 4509844,
+      "sha256": "9cc781d2a0884c0442ea2329021cfb51326a98843cb29e3ce978c63f08d384a4",
+      "origin": "Review-approved animated loop from published native gameplay demonstration; no audio or original raw asset."
+    },
+    {
+      "path": "docs/media/physical-terminal-motion.gif",
+      "bytes": 206703,
+      "sha256": "db3299741d48593873ebff42739aa753b529a22c3da947b364ac40caf4dde966",
+      "origin": "Review-approved animated loop from published native gameplay demonstration; no audio or original raw asset."
+    },
+    {
+      "path": "docs/media/ship-landing-motion.gif",
+      "bytes": 240113,
+      "sha256": "23ed2a1087292f826ade3e5c59449d8166433a4b326e655086357647ba26bd14",
+      "origin": "Review-approved animated loop from published native gameplay demonstration; no audio or original raw asset."
+    },
+    {
+      "path": "docs/media/dropship-delivery.gif",
+      "bytes": 2342517,
+      "sha256": "6afb4dd43d5a64b50a87c233673b56d46f0e7bdd06784869efd5fbb1b5c879fa",
+      "origin": "Review-approved animated loop from published native gameplay demonstration; no audio or original raw asset."
+    },
+    {
+      "path": "docs/media/player-inventory-motion.gif",
+      "bytes": 1670802,
+      "sha256": "fbe4e825a735099cdfe7348cd742a1af898430bd2a6cffd7ca3a4321278fbfce",
+      "origin": "Review-approved animated loop from published native gameplay demonstration; no audio or original raw asset."
+    },
+    {
+      "path": "docs/media/factory-scrap-motion.gif",
+      "bytes": 926008,
+      "sha256": "bd6b1ee9c73d24edd83eebe7fc131bd3770b9962861799f00ac94c828909c04e",
+      "origin": "Review-approved animated loop from published native gameplay demonstration; no audio or original raw asset."
+    },
+    {
+      "path": "docs/media/company-sale-motion.gif",
+      "bytes": 1450864,
+      "sha256": "e54d5dc6536df9affbd540a4af4198a931b5debcebb8b45f74ab1d93d8d23727",
+      "origin": "Review-approved animated loop from published native gameplay demonstration; no audio or original raw asset."
+    },
+    {
+      "path": "docs/media/settings-en.jpg",
+      "bytes": 121027,
+      "sha256": "ee4d0f3eb00c1824b5179324d180c8ae538f121bf71bad7cf984985c806e01d4",
+      "origin": "Review-approved rendered English settings frame; not original raw asset or game binary."
     }
   ],
   "publicSanitizations": [
@@ -4932,6 +4986,60 @@
         "path": "docs/media/ship-interior.jpg",
         "bytes": 71208,
         "sha256": "248246561b88dc7481693d7066934c9569d424b04f3dbe1b0323ed0cf430fc4d",
+        "type": "rendered-gameplay-jpeg"
+      },
+      {
+        "path": "docs/media/menu-settings.gif",
+        "bytes": 165342,
+        "sha256": "378139c1c9ecc69d041b4c50a7945f3dbff5393423b414f7b6217212f52bbc72",
+        "type": "rendered-gameplay-gif"
+      },
+      {
+        "path": "docs/media/ship-interior-motion.gif",
+        "bytes": 4509844,
+        "sha256": "9cc781d2a0884c0442ea2329021cfb51326a98843cb29e3ce978c63f08d384a4",
+        "type": "rendered-gameplay-gif"
+      },
+      {
+        "path": "docs/media/physical-terminal-motion.gif",
+        "bytes": 206703,
+        "sha256": "db3299741d48593873ebff42739aa753b529a22c3da947b364ac40caf4dde966",
+        "type": "rendered-gameplay-gif"
+      },
+      {
+        "path": "docs/media/ship-landing-motion.gif",
+        "bytes": 240113,
+        "sha256": "23ed2a1087292f826ade3e5c59449d8166433a4b326e655086357647ba26bd14",
+        "type": "rendered-gameplay-gif"
+      },
+      {
+        "path": "docs/media/dropship-delivery.gif",
+        "bytes": 2342517,
+        "sha256": "6afb4dd43d5a64b50a87c233673b56d46f0e7bdd06784869efd5fbb1b5c879fa",
+        "type": "rendered-gameplay-gif"
+      },
+      {
+        "path": "docs/media/player-inventory-motion.gif",
+        "bytes": 1670802,
+        "sha256": "fbe4e825a735099cdfe7348cd742a1af898430bd2a6cffd7ca3a4321278fbfce",
+        "type": "rendered-gameplay-gif"
+      },
+      {
+        "path": "docs/media/factory-scrap-motion.gif",
+        "bytes": 926008,
+        "sha256": "bd6b1ee9c73d24edd83eebe7fc131bd3770b9962861799f00ac94c828909c04e",
+        "type": "rendered-gameplay-gif"
+      },
+      {
+        "path": "docs/media/company-sale-motion.gif",
+        "bytes": 1450864,
+        "sha256": "e54d5dc6536df9affbd540a4af4198a931b5debcebb8b45f74ab1d93d8d23727",
+        "type": "rendered-gameplay-gif"
+      },
+      {
+        "path": "docs/media/settings-en.jpg",
+        "bytes": 121027,
+        "sha256": "ee4d0f3eb00c1824b5179324d180c8ae538f121bf71bad7cf984985c806e01d4",
         "type": "rendered-gameplay-jpeg"
       }
     ],

@@ -18,7 +18,7 @@
 
 An experimental native Rust client and migration framework for a cooperative industrial-horror game. The work continues an existing port: a native rendering and simulation foundation, a local-data launcher and a small, deliberately scoped compatibility bridge. It is not an official release of the original game, a finished content-complete port, or a Unity runtime replacement.
 
-The repository contains independently authored source, dependency notices and seven explicitly selected rendered demonstration media files. **It does not distribute the original game, its copyrighted assets, music, voice recordings, extracted shaders, executable, DLLs, mods, or user saves.** Use only materials you own or are authorised to use. The project is AI-assisted; we do not claim exclusively human authorship.
+The repository contains independently authored source, dependency notices and sixteen explicitly selected rendered demonstration media files. **It does not distribute the original game, its copyrighted assets, music, voice recordings, extracted shaders, executable, DLLs, mods, or user saves.** Use only materials you own or are authorised to use. The project is AI-assisted; we do not claim exclusively human authorship.
 
 ## Development showcase
 
@@ -28,12 +28,32 @@ The repository contains independently authored source, dependency notices and se
 
 Actual footage edited from two private native sessions with authorised local materials. The public edit uses an **original score and 19 independently created procedural UI sounds**, not the original game's soundtrack or extracted effects. This is a development demonstration, not proof that every feature works in the clean public-source build.
 
+### Gameplay in motion
+
+Short loops of the actual development trailer, not staged renders.
+
+| Menu and localization | Ship interior and movement |
+| :---: | :---: |
+| [![Menu and localization](docs/media/menu-settings.gif)](docs/media/menu-settings.gif) | [![Ship interior and movement](docs/media/ship-interior-motion.gif)](docs/media/ship-interior-motion.gif) |
+
+| Physical terminal — shop and controls | Native ship landing |
+| :---: | :---: |
+| [![Physical terminal — shop and controls](docs/media/physical-terminal-motion.gif)](docs/media/physical-terminal-motion.gif) | [![Native ship landing](docs/media/ship-landing-motion.gif)](docs/media/ship-landing-motion.gif) |
+
+| Live accelerated dropship | Player movement and equipped item |
+| :---: | :---: |
+| [![Live accelerated dropship](docs/media/dropship-delivery.gif)](docs/media/dropship-delivery.gif) | [![Player movement and equipped item](docs/media/player-inventory-motion.gif)](docs/media/player-inventory-motion.gif) |
+
+| Factory scrap in the verified run | Company counter and actual sale |
+| :---: | :---: |
+| [![Factory scrap in the verified run](docs/media/factory-scrap-motion.gif)](docs/media/factory-scrap-motion.gif) | [![Company counter and actual sale](docs/media/company-sale-motion.gif)](docs/media/company-sale-motion.gif) |
+
 ### Real gameplay screenshots
 
-| Russian Settings | Physical terminal |
+| English Settings | Physical terminal |
 | :---: | :---: |
-| [![Localized settings on the actual client](docs/media/settings-ru.jpg)](docs/media/settings-ru.jpg) | [![Physical terminal on the ship](docs/media/physical-terminal.jpg)](docs/media/physical-terminal.jpg) |
-| Balanced graphics and resolution controls | Actual terminal interaction, first-party bridge prototype |
+| [![English settings on the actual client](docs/media/settings-en.jpg)](docs/media/settings-en.jpg) | [![Physical terminal on the ship](docs/media/physical-terminal.jpg)](docs/media/physical-terminal.jpg) |
+| High graphics preset and 1920 × 1080 controls | Actual terminal interaction, first-party bridge prototype |
 
 | Delivered flashlight | Company sale |
 | :---: | :---: |
