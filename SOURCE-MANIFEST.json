@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "scope": "Publication staging development preview: reviewed clean source code plus exactly six explicitly reviewed rendered gameplay demonstration media. Native Windows x64 release compilation and scoped local startup passed; no game executable/raw resource distribution or full game parity claim. Lists every included file except this manifest; no Git history transferred.",
+  "scope": "Publication staging development preview: reviewed clean source code plus exactly seven explicitly reviewed rendered gameplay demonstration media. Native Windows x64 release compilation and scoped local startup passed; no game executable/raw resource distribution or full game parity claim. Lists every included file except this manifest; no Git history transferred.",
   "files": [
     {
       "path": ".gitattributes",
@@ -10,8 +10,8 @@
     },
     {
       "path": ".gitignore",
-      "bytes": 1088,
-      "sha256": "27f6d228382f15f99282d38c186911465a83f13711b266c9dc814caae4b166c6",
+      "bytes": 1114,
+      "sha256": "ac5c05516a26157a4f2232580103e231f037f4fadf773e83918a159a66ef46b6",
       "origin": "public development documentation/configuration"
     },
     {
@@ -285,6 +285,12 @@
       "origin": "review-approved rendered gameplay video, original score/procedural UI audio; not original raw asset or MIT media grant"
     },
     {
+      "path": "docs/media/main-menu.jpg",
+      "bytes": 86917,
+      "sha256": "f9141e7a95417141fea8361befeb0dcf44588cbc251773e47270b13568ba37f7",
+      "origin": "Review-approved rendered gameplay frame from silent native showcase; not original raw asset or game binary."
+    },
+    {
       "path": "docs/media/physical-terminal.jpg",
       "bytes": 74504,
       "sha256": "cbac9eee82fec893b78fea6e2382e445968b67011d0fe68bd582d3984b57a42f",
@@ -304,8 +310,8 @@
     },
     {
       "path": "docs/media/SHOWCASE.md",
-      "bytes": 3365,
-      "sha256": "735ba5a1a072ea948b7a3ce31140864cb2d406a876c58382c4482585fb8e0fd9",
+      "bytes": 3455,
+      "sha256": "a122bf550248a3ede7838e533a554183fb29904ac66ee548fa0e43e3048c2c26",
       "origin": "public development documentation/configuration"
     },
     {
@@ -3472,14 +3478,14 @@
     },
     {
       "path": "README.md",
-      "bytes": 9610,
-      "sha256": "af089abfa7a0f4be7a6f2738dc90ffeaa6c5d4c10120bf534fd8839a6ee61c0c",
+      "bytes": 9783,
+      "sha256": "681107eb7fddfae39855e6f8130bb0fcb39044949966e1e500a3735f299379fd",
       "origin": "public development documentation/configuration"
     },
     {
       "path": "README.ru.md",
-      "bytes": 15566,
-      "sha256": "d0f1d05569f5c309fc13c0d297a6f4d0d4a92e6a0fbb998732c9f6f79fc7690f",
+      "bytes": 15735,
+      "sha256": "511d5e8d36dd51c8c235de9b7bd7bee6033c5426101aac5823ec344601d95a6a",
       "origin": "public development documentation/configuration"
     },
     {
@@ -4903,6 +4909,12 @@
         "bytes": 52422711,
         "sha256": "bd07ac7c4fb2eff54338c5e1878083c5053823233b0795cf90550d2462b8f220",
         "type": "rendered-gameplay-mp4-original-score-and-procedural-ui-audio"
+      },
+      {
+        "path": "docs/media/main-menu.jpg",
+        "bytes": 86917,
+        "sha256": "f9141e7a95417141fea8361befeb0dcf44588cbc251773e47270b13568ba37f7",
+        "type": "rendered-gameplay-jpeg"
       },
       {
         "path": "docs/media/physical-terminal.jpg",

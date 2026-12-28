@@ -4,11 +4,17 @@
 
 **`Windows x64`** · **`Development preview`** · **`MIT — independently authored code only`**
 
+<p align="center">
+  <a href="docs/media/Lethal-Rust-Public-Showcase.mp4">
+    <img src="docs/media/main-menu.jpg" alt="LETHAL RUST | Main menu" width="900">
+  </a>
+</p>
+
 > **A note from the maintainer:** I have become exhausted working on this project and am opening the source so the community can continue and improve the port. Thank you to everyone who decides to help.
 
 An experimental native Rust client and migration framework for a cooperative industrial-horror game. The work continues an existing port: a native rendering and simulation foundation, a local-data launcher and a small, deliberately scoped compatibility bridge. It is not an official release of the original game, a finished content-complete port, or a Unity runtime replacement.
 
-The repository contains independently authored source, dependency notices and six explicitly selected rendered demonstration media files. **It does not distribute the original game, its copyrighted assets, music, voice recordings, extracted shaders, executable, DLLs, mods, or user saves.** Use only materials you own or are authorised to use. The project is AI-assisted; we do not claim exclusively human authorship.
+The repository contains independently authored source, dependency notices and seven explicitly selected rendered demonstration media files. **It does not distribute the original game, its copyrighted assets, music, voice recordings, extracted shaders, executable, DLLs, mods, or user saves.** Use only materials you own or are authorised to use. The project is AI-assisted; we do not claim exclusively human authorship.
 
 ## Development showcase
 
